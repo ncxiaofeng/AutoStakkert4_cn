@@ -1,0 +1,1563 @@
+{
+ "manifest": [
+  {
+   "name": "TFORMAFTERSTACK",
+   "file": "dfm/TFORMAFTERSTACK.dfm",
+   "size": 19939,
+   "dataoff": 7567336,
+   "dirdataoff": 7097752,
+   "drva": 8954856
+  },
+  {
+   "name": "TFORMALTAZ",
+   "file": "dfm/TFORMALTAZ.dfm",
+   "size": 10207,
+   "dataoff": 7587276,
+   "dirdataoff": 7097768,
+   "drva": 8974796
+  },
+  {
+   "name": "TFORMBROWSE",
+   "file": "dfm/TFORMBROWSE.dfm",
+   "size": 5598,
+   "dataoff": 7597484,
+   "dirdataoff": 7097784,
+   "drva": 8985004
+  },
+  {
+   "name": "TFORMEXPORT",
+   "file": "dfm/TFORMEXPORT.dfm",
+   "size": 279,
+   "dataoff": 7603084,
+   "dirdataoff": 7097800,
+   "drva": 8990604
+  },
+  {
+   "name": "TFORMIMAGE",
+   "file": "dfm/TFORMIMAGE.dfm",
+   "size": 376313,
+   "dataoff": 7603364,
+   "dirdataoff": 7097816,
+   "drva": 8990884
+  },
+  {
+   "name": "TFORMMAIN",
+   "file": "dfm/TFORMMAIN.dfm",
+   "size": 356746,
+   "dataoff": 7979680,
+   "dirdataoff": 7097832,
+   "drva": 9367200
+  }
+ ],
+ "res_rva": 8478720,
+ "res_size": 1248768,
+ "entries": [
+  {
+   "path": [
+    "UNICODEDATA",
+    "CASE",
+    "0"
+   ],
+   "drva": 8487148,
+   "size": 38543,
+   "dataoff": 7099628,
+   "dirdataoff": 7095864
+  },
+  {
+   "path": [
+    "UNICODEDATA",
+    "CATEGORIES",
+    "0"
+   ],
+   "drva": 8525692,
+   "size": 40635,
+   "dataoff": 7138172,
+   "dirdataoff": 7095880
+  },
+  {
+   "path": [
+    "UNICODEDATA",
+    "COMBINING",
+    "0"
+   ],
+   "drva": 8566328,
+   "size": 2262,
+   "dataoff": 7178808,
+   "dirdataoff": 7095896
+  },
+  {
+   "path": [
+    "UNICODEDATA",
+    "COMPOSITION",
+    "0"
+   ],
+   "drva": 8568592,
+   "size": 46268,
+   "dataoff": 7181072,
+   "dirdataoff": 7095912
+  },
+  {
+   "path": [
+    "UNICODEDATA",
+    "DECOMPOSITION",
+    "0"
+   ],
+   "drva": 8614860,
+   "size": 55582,
+   "dataoff": 7227340,
+   "dirdataoff": 7095928
+  },
+  {
+   "path": [
+    "UNICODEDATA",
+    "NUMBERS",
+    "0"
+   ],
+   "drva": 8670444,
+   "size": 8245,
+   "dataoff": 7282924,
+   "dirdataoff": 7095944
+  },
+  {
+   "path": [
+    "1",
+    "1",
+    "1033"
+   ],
+   "drva": 8678692,
+   "size": 308,
+   "dataoff": 7291172,
+   "dirdataoff": 7095960
+  },
+  {
+   "path": [
+    "1",
+    "2",
+    "1033"
+   ],
+   "drva": 8679000,
+   "size": 308,
+   "dataoff": 7291480,
+   "dirdataoff": 7095976
+  },
+  {
+   "path": [
+    "1",
+    "3",
+    "1033"
+   ],
+   "drva": 8679308,
+   "size": 308,
+   "dataoff": 7291788,
+   "dirdataoff": 7095992
+  },
+  {
+   "path": [
+    "1",
+    "4",
+    "1033"
+   ],
+   "drva": 8679616,
+   "size": 308,
+   "dataoff": 7292096,
+   "dirdataoff": 7096008
+  },
+  {
+   "path": [
+    "1",
+    "5",
+    "1033"
+   ],
+   "drva": 8679924,
+   "size": 308,
+   "dataoff": 7292404,
+   "dirdataoff": 7096024
+  },
+  {
+   "path": [
+    "1",
+    "6",
+    "1033"
+   ],
+   "drva": 8680232,
+   "size": 308,
+   "dataoff": 7292712,
+   "dirdataoff": 7096040
+  },
+  {
+   "path": [
+    "1",
+    "7",
+    "1033"
+   ],
+   "drva": 8680540,
+   "size": 308,
+   "dataoff": 7293020,
+   "dirdataoff": 7096056
+  },
+  {
+   "path": [
+    "1",
+    "8",
+    "0"
+   ],
+   "drva": 8680848,
+   "size": 308,
+   "dataoff": 7293328,
+   "dirdataoff": 7096072
+  },
+  {
+   "path": [
+    "1",
+    "9",
+    "0"
+   ],
+   "drva": 8681156,
+   "size": 308,
+   "dataoff": 7293636,
+   "dirdataoff": 7096088
+  },
+  {
+   "path": [
+    "1",
+    "10",
+    "1033"
+   ],
+   "drva": 8681464,
+   "size": 308,
+   "dataoff": 7293944,
+   "dirdataoff": 7096104
+  },
+  {
+   "path": [
+    "2",
+    "CDROM",
+    "1033"
+   ],
+   "drva": 8681772,
+   "size": 192,
+   "dataoff": 7294252,
+   "dirdataoff": 7096120
+  },
+  {
+   "path": [
+    "2",
+    "CLOSEDFOLDER",
+    "1033"
+   ],
+   "drva": 8681964,
+   "size": 224,
+   "dataoff": 7294444,
+   "dirdataoff": 7096136
+  },
+  {
+   "path": [
+    "2",
+    "CURRENTFOLDER",
+    "1033"
+   ],
+   "drva": 8682188,
+   "size": 224,
+   "dataoff": 7294668,
+   "dirdataoff": 7096152
+  },
+  {
+   "path": [
+    "2",
+    "EXECUTABLE",
+    "1033"
+   ],
+   "drva": 8682412,
+   "size": 224,
+   "dataoff": 7294892,
+   "dirdataoff": 7096168
+  },
+  {
+   "path": [
+    "2",
+    "FLOPPY",
+    "1033"
+   ],
+   "drva": 8682636,
+   "size": 192,
+   "dataoff": 7295116,
+   "dirdataoff": 7096184
+  },
+  {
+   "path": [
+    "2",
+    "HARD",
+    "1033"
+   ],
+   "drva": 8682828,
+   "size": 192,
+   "dataoff": 7295308,
+   "dirdataoff": 7096200
+  },
+  {
+   "path": [
+    "2",
+    "JVCUSTOMDATEEDITGLYPH",
+    "0"
+   ],
+   "drva": 8683020,
+   "size": 296,
+   "dataoff": 7295500,
+   "dirdataoff": 7096216
+  },
+  {
+   "path": [
+    "2",
+    "JVDIRECTORYEDITGLYPH",
+    "0"
+   ],
+   "drva": 8683316,
+   "size": 200,
+   "dataoff": 7295796,
+   "dirdataoff": 7096232
+  },
+  {
+   "path": [
+    "2",
+    "JVDIRECTORYEDITXPGLYPH",
+    "0"
+   ],
+   "drva": 8683516,
+   "size": 200,
+   "dataoff": 7295996,
+   "dirdataoff": 7096248
+  },
+  {
+   "path": [
+    "2",
+    "JVFILENAMEEDITGLYPH",
+    "0"
+   ],
+   "drva": 8683716,
+   "size": 200,
+   "dataoff": 7296196,
+   "dirdataoff": 7096264
+  },
+  {
+   "path": [
+    "2",
+    "JVFILENAMEEDITXPGLYPH",
+    "0"
+   ],
+   "drva": 8683916,
+   "size": 200,
+   "dataoff": 7296396,
+   "dirdataoff": 7096280
+  },
+  {
+   "path": [
+    "2",
+    "JVSPINDOWN",
+    "0"
+   ],
+   "drva": 8684116,
+   "size": 72,
+   "dataoff": 7296596,
+   "dirdataoff": 7096296
+  },
+  {
+   "path": [
+    "2",
+    "JVSPINDOWNPOLE",
+    "0"
+   ],
+   "drva": 8684188,
+   "size": 64,
+   "dataoff": 7296668,
+   "dirdataoff": 7096312
+  },
+  {
+   "path": [
+    "2",
+    "JVSPINUP",
+    "0"
+   ],
+   "drva": 8684252,
+   "size": 72,
+   "dataoff": 7296732,
+   "dirdataoff": 7096328
+  },
+  {
+   "path": [
+    "2",
+    "JVSPINUPPOLE",
+    "0"
+   ],
+   "drva": 8684324,
+   "size": 64,
+   "dataoff": 7296804,
+   "dirdataoff": 7096344
+  },
+  {
+   "path": [
+    "2",
+    "KNOWNFILE",
+    "1033"
+   ],
+   "drva": 8684388,
+   "size": 224,
+   "dataoff": 7296868,
+   "dirdataoff": 7096360
+  },
+  {
+   "path": [
+    "2",
+    "NETWORK",
+    "1033"
+   ],
+   "drva": 8684612,
+   "size": 192,
+   "dataoff": 7297092,
+   "dirdataoff": 7096376
+  },
+  {
+   "path": [
+    "2",
+    "OPENFOLDER",
+    "1033"
+   ],
+   "drva": 8684804,
+   "size": 224,
+   "dataoff": 7297284,
+   "dirdataoff": 7096392
+  },
+  {
+   "path": [
+    "2",
+    "PREVIEWGLYPH",
+    "1033"
+   ],
+   "drva": 8685028,
+   "size": 232,
+   "dataoff": 7297508,
+   "dirdataoff": 7096408
+  },
+  {
+   "path": [
+    "2",
+    "RAM",
+    "1033"
+   ],
+   "drva": 8685260,
+   "size": 192,
+   "dataoff": 7297740,
+   "dirdataoff": 7096424
+  },
+  {
+   "path": [
+    "2",
+    "UNKNOWNFILE",
+    "1033"
+   ],
+   "drva": 8685452,
+   "size": 224,
+   "dataoff": 7297932,
+   "dirdataoff": 7096440
+  },
+  {
+   "path": [
+    "3",
+    "1",
+    "1033"
+   ],
+   "drva": 8685676,
+   "size": 1128,
+   "dataoff": 7298156,
+   "dirdataoff": 7096456
+  },
+  {
+   "path": [
+    "3",
+    "2",
+    "1033"
+   ],
+   "drva": 8686804,
+   "size": 4264,
+   "dataoff": 7299284,
+   "dirdataoff": 7096472
+  },
+  {
+   "path": [
+    "3",
+    "3",
+    "1033"
+   ],
+   "drva": 8691068,
+   "size": 9640,
+   "dataoff": 7303548,
+   "dirdataoff": 7096488
+  },
+  {
+   "path": [
+    "3",
+    "4",
+    "1033"
+   ],
+   "drva": 8700708,
+   "size": 38056,
+   "dataoff": 7313188,
+   "dirdataoff": 7096504
+  },
+  {
+   "path": [
+    "3",
+    "5",
+    "1033"
+   ],
+   "drva": 8738764,
+   "size": 67624,
+   "dataoff": 7351244,
+   "dirdataoff": 7096520
+  },
+  {
+   "path": [
+    "3",
+    "6",
+    "1033"
+   ],
+   "drva": 8806388,
+   "size": 15981,
+   "dataoff": 7418868,
+   "dirdataoff": 7096536
+  },
+  {
+   "path": [
+    "5",
+    "DLGTEMPLATE",
+    "0"
+   ],
+   "drva": 8822372,
+   "size": 82,
+   "dataoff": 7434852,
+   "dirdataoff": 7096552
+  },
+  {
+   "path": [
+    "5",
+    "TEXTFILEDLG",
+    "0"
+   ],
+   "drva": 8822456,
+   "size": 82,
+   "dataoff": 7434936,
+   "dirdataoff": 7096568
+  },
+  {
+   "path": [
+    "6",
+    "4050",
+    "0"
+   ],
+   "drva": 8822540,
+   "size": 440,
+   "dataoff": 7435020,
+   "dirdataoff": 7096584
+  },
+  {
+   "path": [
+    "6",
+    "4051",
+    "0"
+   ],
+   "drva": 8822980,
+   "size": 564,
+   "dataoff": 7435460,
+   "dirdataoff": 7096600
+  },
+  {
+   "path": [
+    "6",
+    "4052",
+    "0"
+   ],
+   "drva": 8823544,
+   "size": 556,
+   "dataoff": 7436024,
+   "dirdataoff": 7096616
+  },
+  {
+   "path": [
+    "6",
+    "4053",
+    "0"
+   ],
+   "drva": 8824100,
+   "size": 280,
+   "dataoff": 7436580,
+   "dirdataoff": 7096632
+  },
+  {
+   "path": [
+    "6",
+    "4054",
+    "0"
+   ],
+   "drva": 8824380,
+   "size": 296,
+   "dataoff": 7436860,
+   "dirdataoff": 7096648
+  },
+  {
+   "path": [
+    "6",
+    "4055",
+    "0"
+   ],
+   "drva": 8824676,
+   "size": 272,
+   "dataoff": 7437156,
+   "dirdataoff": 7096664
+  },
+  {
+   "path": [
+    "6",
+    "4056",
+    "0"
+   ],
+   "drva": 8824948,
+   "size": 1124,
+   "dataoff": 7437428,
+   "dirdataoff": 7096680
+  },
+  {
+   "path": [
+    "6",
+    "4057",
+    "0"
+   ],
+   "drva": 8826072,
+   "size": 776,
+   "dataoff": 7438552,
+   "dirdataoff": 7096696
+  },
+  {
+   "path": [
+    "6",
+    "4058",
+    "0"
+   ],
+   "drva": 8826848,
+   "size": 440,
+   "dataoff": 7439328,
+   "dirdataoff": 7096712
+  },
+  {
+   "path": [
+    "6",
+    "4059",
+    "0"
+   ],
+   "drva": 8827288,
+   "size": 492,
+   "dataoff": 7439768,
+   "dirdataoff": 7096728
+  },
+  {
+   "path": [
+    "6",
+    "4060",
+    "0"
+   ],
+   "drva": 8827780,
+   "size": 1532,
+   "dataoff": 7440260,
+   "dirdataoff": 7096744
+  },
+  {
+   "path": [
+    "6",
+    "4061",
+    "0"
+   ],
+   "drva": 8829312,
+   "size": 2156,
+   "dataoff": 7441792,
+   "dirdataoff": 7096760
+  },
+  {
+   "path": [
+    "6",
+    "4062",
+    "0"
+   ],
+   "drva": 8831468,
+   "size": 2236,
+   "dataoff": 7443948,
+   "dirdataoff": 7096776
+  },
+  {
+   "path": [
+    "6",
+    "4063",
+    "0"
+   ],
+   "drva": 8833704,
+   "size": 1960,
+   "dataoff": 7446184,
+   "dirdataoff": 7096792
+  },
+  {
+   "path": [
+    "6",
+    "4064",
+    "0"
+   ],
+   "drva": 8835664,
+   "size": 2128,
+   "dataoff": 7448144,
+   "dirdataoff": 7096808
+  },
+  {
+   "path": [
+    "6",
+    "4065",
+    "0"
+   ],
+   "drva": 8837792,
+   "size": 2664,
+   "dataoff": 7450272,
+   "dirdataoff": 7096824
+  },
+  {
+   "path": [
+    "6",
+    "4066",
+    "0"
+   ],
+   "drva": 8840456,
+   "size": 1760,
+   "dataoff": 7452936,
+   "dirdataoff": 7096840
+  },
+  {
+   "path": [
+    "6",
+    "4067",
+    "0"
+   ],
+   "drva": 8842216,
+   "size": 2124,
+   "dataoff": 7454696,
+   "dirdataoff": 7096856
+  },
+  {
+   "path": [
+    "6",
+    "4068",
+    "0"
+   ],
+   "drva": 8844340,
+   "size": 3056,
+   "dataoff": 7456820,
+   "dirdataoff": 7096872
+  },
+  {
+   "path": [
+    "6",
+    "4069",
+    "0"
+   ],
+   "drva": 8847396,
+   "size": 1076,
+   "dataoff": 7459876,
+   "dirdataoff": 7096888
+  },
+  {
+   "path": [
+    "6",
+    "4070",
+    "0"
+   ],
+   "drva": 8848472,
+   "size": 960,
+   "dataoff": 7460952,
+   "dirdataoff": 7096904
+  },
+  {
+   "path": [
+    "6",
+    "4071",
+    "0"
+   ],
+   "drva": 8849432,
+   "size": 676,
+   "dataoff": 7461912,
+   "dirdataoff": 7096920
+  },
+  {
+   "path": [
+    "6",
+    "4072",
+    "0"
+   ],
+   "drva": 8850108,
+   "size": 972,
+   "dataoff": 7462588,
+   "dirdataoff": 7096936
+  },
+  {
+   "path": [
+    "6",
+    "4073",
+    "0"
+   ],
+   "drva": 8851080,
+   "size": 712,
+   "dataoff": 7463560,
+   "dirdataoff": 7096952
+  },
+  {
+   "path": [
+    "6",
+    "4074",
+    "0"
+   ],
+   "drva": 8851792,
+   "size": 188,
+   "dataoff": 7464272,
+   "dirdataoff": 7096968
+  },
+  {
+   "path": [
+    "6",
+    "4075",
+    "0"
+   ],
+   "drva": 8851980,
+   "size": 404,
+   "dataoff": 7464460,
+   "dirdataoff": 7096984
+  },
+  {
+   "path": [
+    "6",
+    "4076",
+    "0"
+   ],
+   "drva": 8852384,
+   "size": 576,
+   "dataoff": 7464864,
+   "dirdataoff": 7097000
+  },
+  {
+   "path": [
+    "6",
+    "4077",
+    "0"
+   ],
+   "drva": 8852960,
+   "size": 856,
+   "dataoff": 7465440,
+   "dirdataoff": 7097016
+  },
+  {
+   "path": [
+    "6",
+    "4078",
+    "0"
+   ],
+   "drva": 8853816,
+   "size": 1060,
+   "dataoff": 7466296,
+   "dirdataoff": 7097032
+  },
+  {
+   "path": [
+    "6",
+    "4079",
+    "0"
+   ],
+   "drva": 8854876,
+   "size": 1004,
+   "dataoff": 7467356,
+   "dirdataoff": 7097048
+  },
+  {
+   "path": [
+    "6",
+    "4080",
+    "0"
+   ],
+   "drva": 8855880,
+   "size": 1232,
+   "dataoff": 7468360,
+   "dirdataoff": 7097064
+  },
+  {
+   "path": [
+    "6",
+    "4081",
+    "0"
+   ],
+   "drva": 8857112,
+   "size": 596,
+   "dataoff": 7469592,
+   "dirdataoff": 7097080
+  },
+  {
+   "path": [
+    "6",
+    "4082",
+    "0"
+   ],
+   "drva": 8857708,
+   "size": 1012,
+   "dataoff": 7470188,
+   "dirdataoff": 7097096
+  },
+  {
+   "path": [
+    "6",
+    "4083",
+    "0"
+   ],
+   "drva": 8858720,
+   "size": 956,
+   "dataoff": 7471200,
+   "dirdataoff": 7097112
+  },
+  {
+   "path": [
+    "6",
+    "4084",
+    "0"
+   ],
+   "drva": 8859676,
+   "size": 1824,
+   "dataoff": 7472156,
+   "dirdataoff": 7097128
+  },
+  {
+   "path": [
+    "6",
+    "4085",
+    "0"
+   ],
+   "drva": 8861500,
+   "size": 1164,
+   "dataoff": 7473980,
+   "dirdataoff": 7097144
+  },
+  {
+   "path": [
+    "6",
+    "4086",
+    "0"
+   ],
+   "drva": 8862664,
+   "size": 768,
+   "dataoff": 7475144,
+   "dirdataoff": 7097160
+  },
+  {
+   "path": [
+    "6",
+    "4087",
+    "0"
+   ],
+   "drva": 8863432,
+   "size": 840,
+   "dataoff": 7475912,
+   "dirdataoff": 7097176
+  },
+  {
+   "path": [
+    "6",
+    "4088",
+    "0"
+   ],
+   "drva": 8864272,
+   "size": 980,
+   "dataoff": 7476752,
+   "dirdataoff": 7097192
+  },
+  {
+   "path": [
+    "6",
+    "4089",
+    "0"
+   ],
+   "drva": 8865252,
+   "size": 912,
+   "dataoff": 7477732,
+   "dirdataoff": 7097208
+  },
+  {
+   "path": [
+    "6",
+    "4090",
+    "0"
+   ],
+   "drva": 8866164,
+   "size": 204,
+   "dataoff": 7478644,
+   "dirdataoff": 7097224
+  },
+  {
+   "path": [
+    "6",
+    "4091",
+    "0"
+   ],
+   "drva": 8866368,
+   "size": 176,
+   "dataoff": 7478848,
+   "dirdataoff": 7097240
+  },
+  {
+   "path": [
+    "6",
+    "4092",
+    "0"
+   ],
+   "drva": 8866544,
+   "size": 704,
+   "dataoff": 7479024,
+   "dirdataoff": 7097256
+  },
+  {
+   "path": [
+    "6",
+    "4093",
+    "0"
+   ],
+   "drva": 8867248,
+   "size": 1084,
+   "dataoff": 7479728,
+   "dirdataoff": 7097272
+  },
+  {
+   "path": [
+    "6",
+    "4094",
+    "0"
+   ],
+   "drva": 8868332,
+   "size": 824,
+   "dataoff": 7480812,
+   "dirdataoff": 7097288
+  },
+  {
+   "path": [
+    "6",
+    "4095",
+    "0"
+   ],
+   "drva": 8869156,
+   "size": 744,
+   "dataoff": 7481636,
+   "dirdataoff": 7097304
+  },
+  {
+   "path": [
+    "6",
+    "4096",
+    "0"
+   ],
+   "drva": 8869900,
+   "size": 820,
+   "dataoff": 7482380,
+   "dirdataoff": 7097320
+  },
+  {
+   "path": [
+    "10",
+    "BBABORT",
+    "1033"
+   ],
+   "drva": 8870720,
+   "size": 3421,
+   "dataoff": 7483200,
+   "dirdataoff": 7097336
+  },
+  {
+   "path": [
+    "10",
+    "BBABORT_DISABLED",
+    "1033"
+   ],
+   "drva": 8874144,
+   "size": 3415,
+   "dataoff": 7486624,
+   "dirdataoff": 7097352
+  },
+  {
+   "path": [
+    "10",
+    "BBALL",
+    "1033"
+   ],
+   "drva": 8877560,
+   "size": 3324,
+   "dataoff": 7490040,
+   "dirdataoff": 7097368
+  },
+  {
+   "path": [
+    "10",
+    "BBALL_DISABLED",
+    "1033"
+   ],
+   "drva": 8880884,
+   "size": 3289,
+   "dataoff": 7493364,
+   "dirdataoff": 7097384
+  },
+  {
+   "path": [
+    "10",
+    "BBCANCEL",
+    "1033"
+   ],
+   "drva": 8884176,
+   "size": 3421,
+   "dataoff": 7496656,
+   "dirdataoff": 7097400
+  },
+  {
+   "path": [
+    "10",
+    "BBCANCEL_DISABLED",
+    "1033"
+   ],
+   "drva": 8887600,
+   "size": 3415,
+   "dataoff": 7500080,
+   "dirdataoff": 7097416
+  },
+  {
+   "path": [
+    "10",
+    "BBCLOSE",
+    "1033"
+   ],
+   "drva": 8891016,
+   "size": 3150,
+   "dataoff": 7503496,
+   "dirdataoff": 7097432
+  },
+  {
+   "path": [
+    "10",
+    "BBCLOSE_DISABLED",
+    "1033"
+   ],
+   "drva": 8894168,
+   "size": 3150,
+   "dataoff": 7506648,
+   "dirdataoff": 7097448
+  },
+  {
+   "path": [
+    "10",
+    "BBHELP",
+    "1033"
+   ],
+   "drva": 8897320,
+   "size": 3253,
+   "dataoff": 7509800,
+   "dirdataoff": 7097464
+  },
+  {
+   "path": [
+    "10",
+    "BBHELP_DISABLED",
+    "1033"
+   ],
+   "drva": 8900576,
+   "size": 3248,
+   "dataoff": 7513056,
+   "dirdataoff": 7097480
+  },
+  {
+   "path": [
+    "10",
+    "BBIGNORE",
+    "1033"
+   ],
+   "drva": 8903824,
+   "size": 3414,
+   "dataoff": 7516304,
+   "dirdataoff": 7097496
+  },
+  {
+   "path": [
+    "10",
+    "BBIGNORE_DISABLED",
+    "1033"
+   ],
+   "drva": 8907240,
+   "size": 3399,
+   "dataoff": 7519720,
+   "dirdataoff": 7097512
+  },
+  {
+   "path": [
+    "10",
+    "BBNO",
+    "1033"
+   ],
+   "drva": 8910640,
+   "size": 3522,
+   "dataoff": 7523120,
+   "dirdataoff": 7097528
+  },
+  {
+   "path": [
+    "10",
+    "BBNO_DISABLED",
+    "1033"
+   ],
+   "drva": 8914164,
+   "size": 3525,
+   "dataoff": 7526644,
+   "dirdataoff": 7097544
+  },
+  {
+   "path": [
+    "10",
+    "BBOK",
+    "1033"
+   ],
+   "drva": 8917692,
+   "size": 3315,
+   "dataoff": 7530172,
+   "dirdataoff": 7097560
+  },
+  {
+   "path": [
+    "10",
+    "BBOK_DISABLED",
+    "1033"
+   ],
+   "drva": 8921008,
+   "size": 3309,
+   "dataoff": 7533488,
+   "dirdataoff": 7097576
+  },
+  {
+   "path": [
+    "10",
+    "BBRETRY",
+    "1033"
+   ],
+   "drva": 8924320,
+   "size": 3497,
+   "dataoff": 7536800,
+   "dirdataoff": 7097592
+  },
+  {
+   "path": [
+    "10",
+    "BBRETRY_DISABLED",
+    "1033"
+   ],
+   "drva": 8927820,
+   "size": 3494,
+   "dataoff": 7540300,
+   "dirdataoff": 7097608
+  },
+  {
+   "path": [
+    "10",
+    "BBYES",
+    "1033"
+   ],
+   "drva": 8931316,
+   "size": 3315,
+   "dataoff": 7543796,
+   "dirdataoff": 7097624
+  },
+  {
+   "path": [
+    "10",
+    "BBYES_DISABLED",
+    "1033"
+   ],
+   "drva": 8934632,
+   "size": 3309,
+   "dataoff": 7547112,
+   "dirdataoff": 7097640
+  },
+  {
+   "path": [
+    "10",
+    "DVCLAL",
+    "0"
+   ],
+   "drva": 8937944,
+   "size": 16,
+   "dataoff": 7550424,
+   "dirdataoff": 7097656
+  },
+  {
+   "path": [
+    "10",
+    "MSG_ERROR",
+    "1033"
+   ],
+   "drva": 8937960,
+   "size": 5259,
+   "dataoff": 7550440,
+   "dirdataoff": 7097672
+  },
+  {
+   "path": [
+    "10",
+    "MSG_INFO",
+    "1033"
+   ],
+   "drva": 8943220,
+   "size": 4382,
+   "dataoff": 7555700,
+   "dirdataoff": 7097688
+  },
+  {
+   "path": [
+    "10",
+    "MSG_WARNING",
+    "1033"
+   ],
+   "drva": 8947604,
+   "size": 3468,
+   "dataoff": 7560084,
+   "dirdataoff": 7097704
+  },
+  {
+   "path": [
+    "10",
+    "PACKAGEINFO",
+    "0"
+   ],
+   "drva": 8951072,
+   "size": 3780,
+   "dataoff": 7563552,
+   "dirdataoff": 7097720
+  },
+  {
+   "path": [
+    "10",
+    "PLATFORMTARGETS",
+    "1033"
+   ],
+   "drva": 8954852,
+   "size": 4,
+   "dataoff": 7567332,
+   "dirdataoff": 7097736
+  },
+  {
+   "path": [
+    "10",
+    "TFORMAFTERSTACK",
+    "0"
+   ],
+   "drva": 8954856,
+   "size": 19939,
+   "dataoff": 7567336,
+   "dirdataoff": 7097752
+  },
+  {
+   "path": [
+    "10",
+    "TFORMALTAZ",
+    "0"
+   ],
+   "drva": 8974796,
+   "size": 10207,
+   "dataoff": 7587276,
+   "dirdataoff": 7097768
+  },
+  {
+   "path": [
+    "10",
+    "TFORMBROWSE",
+    "0"
+   ],
+   "drva": 8985004,
+   "size": 5598,
+   "dataoff": 7597484,
+   "dirdataoff": 7097784
+  },
+  {
+   "path": [
+    "10",
+    "TFORMEXPORT",
+    "0"
+   ],
+   "drva": 8990604,
+   "size": 279,
+   "dataoff": 7603084,
+   "dirdataoff": 7097800
+  },
+  {
+   "path": [
+    "10",
+    "TFORMIMAGE",
+    "0"
+   ],
+   "drva": 8990884,
+   "size": 376313,
+   "dataoff": 7603364,
+   "dirdataoff": 7097816
+  },
+  {
+   "path": [
+    "10",
+    "TFORMMAIN",
+    "0"
+   ],
+   "drva": 9367200,
+   "size": 356746,
+   "dataoff": 7979680,
+   "dirdataoff": 7097832
+  },
+  {
+   "path": [
+    "12",
+    "CAT_DRAG_COPY",
+    "1033"
+   ],
+   "drva": 9723948,
+   "size": 20,
+   "dataoff": 8336428,
+   "dirdataoff": 7097848
+  },
+  {
+   "path": [
+    "12",
+    "JVDRAGCURSOR",
+    "0"
+   ],
+   "drva": 9723968,
+   "size": 20,
+   "dataoff": 8336448,
+   "dirdataoff": 7097864
+  },
+  {
+   "path": [
+    "12",
+    "JVHANDCURSOR",
+    "0"
+   ],
+   "drva": 9723988,
+   "size": 20,
+   "dataoff": 8336468,
+   "dirdataoff": 7097880
+  },
+  {
+   "path": [
+    "12",
+    "32761",
+    "1033"
+   ],
+   "drva": 9724008,
+   "size": 20,
+   "dataoff": 8336488,
+   "dirdataoff": 7097896
+  },
+  {
+   "path": [
+    "12",
+    "32762",
+    "1033"
+   ],
+   "drva": 9724028,
+   "size": 20,
+   "dataoff": 8336508,
+   "dirdataoff": 7097912
+  },
+  {
+   "path": [
+    "12",
+    "32763",
+    "1033"
+   ],
+   "drva": 9724048,
+   "size": 20,
+   "dataoff": 8336528,
+   "dirdataoff": 7097928
+  },
+  {
+   "path": [
+    "12",
+    "32764",
+    "1033"
+   ],
+   "drva": 9724068,
+   "size": 20,
+   "dataoff": 8336548,
+   "dirdataoff": 7097944
+  },
+  {
+   "path": [
+    "12",
+    "32765",
+    "1033"
+   ],
+   "drva": 9724088,
+   "size": 20,
+   "dataoff": 8336568,
+   "dirdataoff": 7097960
+  },
+  {
+   "path": [
+    "12",
+    "32766",
+    "1033"
+   ],
+   "drva": 9724108,
+   "size": 20,
+   "dataoff": 8336588,
+   "dirdataoff": 7097976
+  },
+  {
+   "path": [
+    "12",
+    "32767",
+    "1033"
+   ],
+   "drva": 9724128,
+   "size": 20,
+   "dataoff": 8336608,
+   "dirdataoff": 7097992
+  },
+  {
+   "path": [
+    "14",
+    "MAINICON",
+    "1033"
+   ],
+   "drva": 9724148,
+   "size": 90,
+   "dataoff": 8336628,
+   "dirdataoff": 7098008
+  },
+  {
+   "path": [
+    "16",
+    "1",
+    "1033"
+   ],
+   "drva": 9724240,
+   "size": 952,
+   "dataoff": 8336720,
+   "dirdataoff": 7098024
+  },
+  {
+   "path": [
+    "24",
+    "1",
+    "1033"
+   ],
+   "drva": 9725192,
+   "size": 1801,
+   "dataoff": 8337672,
+   "dirdataoff": 7098040
+  }
+ ]
+}

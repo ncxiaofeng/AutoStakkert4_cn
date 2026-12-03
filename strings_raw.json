@@ -1,0 +1,5240 @@
+[
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "FormAfterStack",
+  "cls": "TFormAfterStack",
+  "path": "FormAfterStack",
+  "prop": "Caption",
+  "text": "Stack Filename Options",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "GroupBox1",
+  "cls": "TGroupBox",
+  "path": "FormAfterStack.GroupBox1",
+  "prop": "Caption",
+  "text": "After Processing...",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "labelDetectUrl",
+  "cls": "TLabel",
+  "path": "FormAfterStack.GroupBox1.labelDetectUrl",
+  "prop": "Hint",
+  "text": "http://www.astrosurf.com/planetessaf/doc/project_detect.php",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "labelDetectUrl",
+  "cls": "TLabel",
+  "path": "FormAfterStack.GroupBox1.labelDetectUrl",
+  "prop": "Caption",
+  "text": "(website)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "Label39",
+  "cls": "TLabel",
+  "path": "FormAfterStack.GroupBox1.Label39",
+  "prop": "Caption",
+  "text": "file path",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "Label38",
+  "cls": "TLabel",
+  "path": "FormAfterStack.GroupBox1.Label38",
+  "prop": "Caption",
+  "text": "parameters",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "labelSessionsWarning",
+  "cls": "TLabel",
+  "path": "FormAfterStack.GroupBox1.labelSessionsWarning",
+  "prop": "Caption",
+  "text": "Requires session files to be saved. Check advanced menu!",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "checkRegistax",
+  "cls": "TCheckBox",
+  "path": "FormAfterStack.GroupBox1.checkRegistax",
+  "prop": "Hint",
+  "text": "Registax MUST be running! (either version 5 or 6)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "checkRegistax",
+  "cls": "TCheckBox",
+  "path": "FormAfterStack.GroupBox1.checkRegistax",
+  "prop": "Caption",
+  "text": "Send image stack to an open Registax or WaveSharp instance wavelet editing)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "checkPhotoshop",
+  "cls": "TCheckBox",
+  "path": "FormAfterStack.GroupBox1.checkPhotoshop",
+  "prop": "Hint",
+  "text": "Photoshop MUST be running!",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "checkPhotoshop",
+  "cls": "TCheckBox",
+  "path": "FormAfterStack.GroupBox1.checkPhotoshop",
+  "prop": "Caption",
+  "text": "Send image stack to an open Photoshop instance",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "btnResend",
+  "cls": "TButton",
+  "path": "FormAfterStack.GroupBox1.btnResend",
+  "prop": "Caption",
+  "text": "(re)send stack files",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "checkSendToDetect",
+  "cls": "TCheckBox",
+  "path": "FormAfterStack.GroupBox1.checkSendToDetect",
+  "prop": "Hint",
+  "text": "Registax MUST be running! (either version 5 or 6)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "checkSendToDetect",
+  "cls": "TCheckBox",
+  "path": "FormAfterStack.GroupBox1.checkSendToDetect",
+  "prop": "Caption",
+  "text": "Use DeTeCt impact detection software (Marc Delcroix)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "editDetectParameters",
+  "cls": "TEdit",
+  "path": "FormAfterStack.GroupBox1.editDetectParameters",
+  "prop": "Hint",
+  "text": "(spaces in name are ignored!)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "editDetectParameters",
+  "cls": "TEdit",
+  "path": "FormAfterStack.GroupBox1.editDetectParameters",
+  "prop": "Text",
+  "text": "-automatic -noreprocessing",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "btnLocateDetect",
+  "cls": "TButton",
+  "path": "FormAfterStack.GroupBox1.btnLocateDetect",
+  "prop": "Hint",
+  "text": "Locate detect.exe, otherwise assumes it's in current AutoStakkert.exe directorry",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "btnLocateDetect",
+  "cls": "TButton",
+  "path": "FormAfterStack.GroupBox1.btnLocateDetect",
+  "prop": "Caption",
+  "text": "Locate Detect.exe",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "editDetectExe",
+  "cls": "TEdit",
+  "path": "FormAfterStack.GroupBox1.editDetectExe",
+  "prop": "Hint",
+  "text": "(spaces in name are ignored!)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "editDetectExe",
+  "cls": "TEdit",
+  "path": "FormAfterStack.GroupBox1.editDetectExe",
+  "prop": "Text",
+  "text": "detect.exe",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "GroupBox2",
+  "cls": "TGroupBox",
+  "path": "FormAfterStack.GroupBox2",
+  "prop": "Caption",
+  "text": "Stack Filename Options",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "Label3",
+  "cls": "TLabel",
+  "path": "FormAfterStack.GroupBox2.Label3",
+  "prop": "Caption",
+  "text": ".[ext]",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "Label4",
+  "cls": "TLabel",
+  "path": "FormAfterStack.GroupBox2.Label4",
+  "prop": "Caption",
+  "text": ".[ext]",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "Label6",
+  "cls": "TLabel",
+  "path": "FormAfterStack.GroupBox2.Label6",
+  "prop": "Hint",
+  "text": "(example gradient scale)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "Label7",
+  "cls": "TLabel",
+  "path": "FormAfterStack.GroupBox2.Label7",
+  "prop": "Hint",
+  "text": "(example laplacian scale)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "Label8",
+  "cls": "TLabel",
+  "path": "FormAfterStack.GroupBox2.Label8",
+  "prop": "Hint",
+  "text": "(example ap count)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "Label9",
+  "cls": "TLabel",
+  "path": "FormAfterStack.GroupBox2.Label9",
+  "prop": "Caption",
+  "text": "[sc] stack count",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "Label10",
+  "cls": "TLabel",
+  "path": "FormAfterStack.GroupBox2.Label10",
+  "prop": "Caption",
+  "text": "[qe] quality estimater",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "Label11",
+  "cls": "TLabel",
+  "path": "FormAfterStack.GroupBox2.Label11",
+  "prop": "Caption",
+  "text": "[ac] ap count",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "Label12",
+  "cls": "TLabel",
+  "path": "FormAfterStack.GroupBox2.Label12",
+  "prop": "Caption",
+  "text": "[bn] base source name",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "Label13",
+  "cls": "TLabel",
+  "path": "FormAfterStack.GroupBox2.Label13",
+  "prop": "Caption",
+  "text": "[ri] resample information",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "Label14",
+  "cls": "TLabel",
+  "path": "FormAfterStack.GroupBox2.Label14",
+  "prop": "Caption",
+  "text": "[rs] raw or sharpened",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "Label15",
+  "cls": "TLabel",
+  "path": "FormAfterStack.GroupBox2.Label15",
+  "prop": "Caption",
+  "text": "[ei] expand information",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "Label16",
+  "cls": "TLabel",
+  "path": "FormAfterStack.GroupBox2.Label16",
+  "prop": "Hint",
+  "text": "(example expand sequence number)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "Label17",
+  "cls": "TLabel",
+  "path": "FormAfterStack.GroupBox2.Label17",
+  "prop": "Hint",
+  "text": "(example stack %)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "Label18",
+  "cls": "TLabel",
+  "path": "FormAfterStack.GroupBox2.Label18",
+  "prop": "Hint",
+  "text": "(example number of frames)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "Label19",
+  "cls": "TLabel",
+  "path": "FormAfterStack.GroupBox2.Label19",
+  "prop": "Caption",
+  "text": "Field delimiter",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "lblCategoryImageStabilization",
+  "cls": "TLabel",
+  "path": "FormAfterStack.GroupBox2.lblCategoryImageStabilization",
+  "prop": "Hint",
+  "text": "Coarse Image Alignment",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "lblCategoryImageStabilization",
+  "cls": "TLabel",
+  "path": "FormAfterStack.GroupBox2.lblCategoryImageStabilization",
+  "prop": "Caption",
+  "text": "Fields",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "Label1",
+  "cls": "TLabel",
+  "path": "FormAfterStack.GroupBox2.Label1",
+  "prop": "Hint",
+  "text": "Coarse Image Alignment",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "Label1",
+  "cls": "TLabel",
+  "path": "FormAfterStack.GroupBox2.Label1",
+  "prop": "Caption",
+  "text": "Sample filename:",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "Label2",
+  "cls": "TLabel",
+  "path": "FormAfterStack.GroupBox2.Label2",
+  "prop": "Caption",
+  "text": "or ... Saving in Folders",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "Label27",
+  "cls": "TLabel",
+  "path": "FormAfterStack.GroupBox2.Label27",
+  "prop": "Caption",
+  "text": "Single filename ",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "Label29",
+  "cls": "TLabel",
+  "path": "FormAfterStack.GroupBox2.Label29",
+  "prop": "Caption",
+  "text": "AutoStakkert! will overwrite stack files, make sure the filename is specific enough! ",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "Label30",
+  "cls": "TLabel",
+  "path": "FormAfterStack.GroupBox2.Label30",
+  "prop": "Caption",
+  "text": "(when creating multiple stacks in one go, you should always use the stack count field!",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "Label31",
+  "cls": "TLabel",
+  "path": "FormAfterStack.GroupBox2.Label31",
+  "prop": "Caption",
+  "text": "[ff] free field",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "Label33",
+  "cls": "TLabel",
+  "path": "FormAfterStack.GroupBox2.Label33",
+  "prop": "Caption",
+  "text": "[lg] local global quality",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "Label35",
+  "cls": "TLabel",
+  "path": "FormAfterStack.GroupBox2.Label35",
+  "prop": "Caption",
+  "text": "[li] limit information",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "Label37",
+  "cls": "TLabel",
+  "path": "FormAfterStack.GroupBox2.Label37",
+  "prop": "Hint",
+  "text": "(example expand sequence number)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "Label41",
+  "cls": "TLabel",
+  "path": "FormAfterStack.GroupBox2.Label41",
+  "prop": "Caption",
+  "text": "[fq] median frame quality",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "Label5",
+  "cls": "TLabel",
+  "path": "FormAfterStack.GroupBox2.Label5",
+  "prop": "Caption",
+  "text": "[q] stack quality",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "editFilenameSingleFormat",
+  "cls": "TEdit",
+  "path": "FormAfterStack.GroupBox2.editFilenameSingleFormat",
+  "prop": "Hint",
+  "text": "(spaces in name are ignored!)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "editFilenameSingleFormat",
+  "cls": "TEdit",
+  "path": "FormAfterStack.GroupBox2.editFilenameSingleFormat",
+  "prop": "Text",
+  "text": "[bn] [ff] [li] [ei] AS_[sc] [qe] [ac] [ri] [rs]",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "editFilenameFolder",
+  "cls": "TEdit",
+  "path": "FormAfterStack.GroupBox2.editFilenameFolder",
+  "prop": "Hint",
+  "text": "folder name",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "editFilenameFolder",
+  "cls": "TEdit",
+  "path": "FormAfterStack.GroupBox2.editFilenameFolder",
+  "prop": "Text",
+  "text": "AS_[sc]",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "editFilenameFolderFormat",
+  "cls": "TEdit",
+  "path": "FormAfterStack.GroupBox2.editFilenameFolderFormat",
+  "prop": "Hint",
+  "text": "(spaces in name are ignored!)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "editFilenameFolderFormat",
+  "cls": "TEdit",
+  "path": "FormAfterStack.GroupBox2.editFilenameFolderFormat",
+  "prop": "Text",
+  "text": "[bn] [ff] [li] [ei] [qe] [ac] [ri] [rs]",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "editScF",
+  "cls": "TEdit",
+  "path": "FormAfterStack.GroupBox2.editScF",
+  "prop": "Hint",
+  "text": "Frame # stack count prefix",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "editScF",
+  "cls": "TEdit",
+  "path": "FormAfterStack.GroupBox2.editScF",
+  "prop": "Text",
+  "text": "F",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "editScP",
+  "cls": "TEdit",
+  "path": "FormAfterStack.GroupBox2.editScP",
+  "prop": "Hint",
+  "text": "Frame % prefix",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "editScP",
+  "cls": "TEdit",
+  "path": "FormAfterStack.GroupBox2.editScP",
+  "prop": "Text",
+  "text": "P",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "editQeGradient",
+  "cls": "TEdit",
+  "path": "FormAfterStack.GroupBox2.editQeGradient",
+  "prop": "Hint",
+  "text": "Gradient quality estimator prefix",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "editQeGradient",
+  "cls": "TEdit",
+  "path": "FormAfterStack.GroupBox2.editQeGradient",
+  "prop": "Text",
+  "text": "grad",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "editQeLaplace",
+  "cls": "TEdit",
+  "path": "FormAfterStack.GroupBox2.editQeLaplace",
+  "prop": "Hint",
+  "text": "Laplacian quality estimator prefix",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "editQeLaplace",
+  "cls": "TEdit",
+  "path": "FormAfterStack.GroupBox2.editQeLaplace",
+  "prop": "Text",
+  "text": "lapl",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "editAc",
+  "cls": "TEdit",
+  "path": "FormAfterStack.GroupBox2.editAc",
+  "prop": "Hint",
+  "text": "AP count prefix",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "editAc",
+  "cls": "TEdit",
+  "path": "FormAfterStack.GroupBox2.editAc",
+  "prop": "Text",
+  "text": "ap",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "editRiDrizzle15",
+  "cls": "TEdit",
+  "path": "FormAfterStack.GroupBox2.editRiDrizzle15",
+  "prop": "Hint",
+  "text": "Drizzle 1.5x",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "editRiDrizzle15",
+  "cls": "TEdit",
+  "path": "FormAfterStack.GroupBox2.editRiDrizzle15",
+  "prop": "Text",
+  "text": "Drizzle15",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "editRiDrizzle30",
+  "cls": "TEdit",
+  "path": "FormAfterStack.GroupBox2.editRiDrizzle30",
+  "prop": "Hint",
+  "text": "Drizzle 3.0x",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "editRiDrizzle30",
+  "cls": "TEdit",
+  "path": "FormAfterStack.GroupBox2.editRiDrizzle30",
+  "prop": "Text",
+  "text": "Drizzle30",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "editRiResample20",
+  "cls": "TEdit",
+  "path": "FormAfterStack.GroupBox2.editRiResample20",
+  "prop": "Hint",
+  "text": "Resample 2.0x",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "editRiResample20",
+  "cls": "TEdit",
+  "path": "FormAfterStack.GroupBox2.editRiResample20",
+  "prop": "Text",
+  "text": "Resample20",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "editRiNone",
+  "cls": "TEdit",
+  "path": "FormAfterStack.GroupBox2.editRiNone",
+  "prop": "Hint",
+  "text": "No drizzle or resampling",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "editRsRaw",
+  "cls": "TEdit",
+  "path": "FormAfterStack.GroupBox2.editRsRaw",
+  "prop": "Hint",
+  "text": "Raw stacks",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "editRsConv",
+  "cls": "TEdit",
+  "path": "FormAfterStack.GroupBox2.editRsConv",
+  "prop": "Hint",
+  "text": "Sharpened stacks",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "editRsConv",
+  "cls": "TEdit",
+  "path": "FormAfterStack.GroupBox2.editRsConv",
+  "prop": "Text",
+  "text": "conv",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "editEiExpand",
+  "cls": "TEdit",
+  "path": "FormAfterStack.GroupBox2.editEiExpand",
+  "prop": "Hint",
+  "text": "When expanding a recording, each substack requires an additional unique number!",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "editEiExpand",
+  "cls": "TEdit",
+  "path": "FormAfterStack.GroupBox2.editEiExpand",
+  "prop": "Text",
+  "text": "expand",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "btnLoadDefaultsFilenames",
+  "cls": "TButton",
+  "path": "FormAfterStack.GroupBox2.btnLoadDefaultsFilenames",
+  "prop": "Hint",
+  "text": "Load AS! default filename options",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "btnLoadDefaultsFilenames",
+  "cls": "TButton",
+  "path": "FormAfterStack.GroupBox2.btnLoadDefaultsFilenames",
+  "prop": "Caption",
+  "text": "Load Default",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "editDelimiter",
+  "cls": "TEdit",
+  "path": "FormAfterStack.GroupBox2.editDelimiter",
+  "prop": "Hint",
+  "text": "Delimiter between all fields (spaces are ignored)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "editEiNone",
+  "cls": "TEdit",
+  "path": "FormAfterStack.GroupBox2.editEiNone",
+  "prop": "Hint",
+  "text": "If expanding is not active (Default!)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "checkDelimiterOnlyNonEmpty",
+  "cls": "TCheckBox",
+  "path": "FormAfterStack.GroupBox2.checkDelimiterOnlyNonEmpty",
+  "prop": "Hint",
+  "text": "Only use the field delimiter for non-empty fields!",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "checkDelimiterOnlyNonEmpty",
+  "cls": "TCheckBox",
+  "path": "FormAfterStack.GroupBox2.checkDelimiterOnlyNonEmpty",
+  "prop": "Caption",
+  "text": "only for non-empty fields",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "editLgLocal",
+  "cls": "TEdit",
+  "path": "FormAfterStack.GroupBox2.editLgLocal",
+  "prop": "Hint",
+  "text": "Local quality (edge/gradient only)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "editLgLocal",
+  "cls": "TEdit",
+  "path": "FormAfterStack.GroupBox2.editLgLocal",
+  "prop": "Text",
+  "text": "local",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "editLgGlobal",
+  "cls": "TEdit",
+  "path": "FormAfterStack.GroupBox2.editLgGlobal",
+  "prop": "Hint",
+  "text": "Global quality",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "editLgGlobal",
+  "cls": "TEdit",
+  "path": "FormAfterStack.GroupBox2.editLgGlobal",
+  "prop": "Text",
+  "text": "global",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "btnSimple",
+  "cls": "TButton",
+  "path": "FormAfterStack.GroupBox2.btnSimple",
+  "prop": "Hint",
+  "text": "Load minimalistic filename options (warning! will likely often overwrite stacks!)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "btnSimple",
+  "cls": "TButton",
+  "path": "FormAfterStack.GroupBox2.btnSimple",
+  "prop": "Caption",
+  "text": "Minimalistic",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "btnLoadDefaultFields",
+  "cls": "TButton",
+  "path": "FormAfterStack.GroupBox2.btnLoadDefaultFields",
+  "prop": "Caption",
+  "text": "Load Default",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "editLiNone",
+  "cls": "TEdit",
+  "path": "FormAfterStack.GroupBox2.editLiNone",
+  "prop": "Hint",
+  "text": "If limit is not active (Default!)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "editLiLimit",
+  "cls": "TEdit",
+  "path": "FormAfterStack.GroupBox2.editLiLimit",
+  "prop": "Hint",
+  "text": "This text is added when limit function was activated",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "editLiLimit",
+  "cls": "TEdit",
+  "path": "FormAfterStack.GroupBox2.editLiLimit",
+  "prop": "Text",
+  "text": "limit",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "editFrameQualityFormat",
+  "cls": "TEdit",
+  "path": "FormAfterStack.GroupBox2.editFrameQualityFormat",
+  "prop": "Hint",
+  "text": "Local quality (edge/gradient only)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "editStackQualityFormat",
+  "cls": "TEdit",
+  "path": "FormAfterStack.GroupBox2.editStackQualityFormat",
+  "prop": "Hint",
+  "text": "Local quality (edge/gradient only)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "editRiResample10",
+  "cls": "TEdit",
+  "path": "FormAfterStack.GroupBox2.editRiResample10",
+  "prop": "Hint",
+  "text": "Resample 2.0x",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "editRiResample10",
+  "cls": "TEdit",
+  "path": "FormAfterStack.GroupBox2.editRiResample10",
+  "prop": "Text",
+  "text": "Resample10",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMAFTERSTACK",
+  "obj": "openDialogDetect",
+  "cls": "TOpenDialog",
+  "path": "FormAfterStack.openDialogDetect",
+  "prop": "Filter",
+  "text": "*.exe",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "formAltAz",
+  "cls": "TformAltAz",
+  "path": "formAltAz",
+  "prop": "Caption",
+  "text": "Experimental Features",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "Label1",
+  "cls": "TLabel",
+  "path": "formAltAz.GroupBox1.Label1",
+  "prop": "Caption",
+  "text": "Observer ",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "Label2",
+  "cls": "TLabel",
+  "path": "formAltAz.GroupBox1.Label2",
+  "prop": "Caption",
+  "text": "Object",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "Label3",
+  "cls": "TLabel",
+  "path": "formAltAz.GroupBox1.Label3",
+  "prop": "Caption",
+  "text": "Duration",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "Label4",
+  "cls": "TLabel",
+  "path": "formAltAz.GroupBox1.Label4",
+  "prop": "Caption",
+  "text": "Latitude",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "Label5",
+  "cls": "TLabel",
+  "path": "formAltAz.GroupBox1.Label5",
+  "prop": "Caption",
+  "text": "Altitude",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "Label7",
+  "cls": "TLabel",
+  "path": "formAltAz.GroupBox1.Label7",
+  "prop": "Caption",
+  "text": "Azimuth",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "Label8",
+  "cls": "TLabel",
+  "path": "formAltAz.GroupBox1.Label8",
+  "prop": "Caption",
+  "text": "Recording",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "Label9",
+  "cls": "TLabel",
+  "path": "formAltAz.GroupBox1.Label9",
+  "prop": "Caption",
+  "text": "deg.",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "Label10",
+  "cls": "TLabel",
+  "path": "formAltAz.GroupBox1.Label10",
+  "prop": "Caption",
+  "text": "deg.",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "Label11",
+  "cls": "TLabel",
+  "path": "formAltAz.GroupBox1.Label11",
+  "prop": "Caption",
+  "text": "deg.",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "Label12",
+  "cls": "TLabel",
+  "path": "formAltAz.GroupBox1.Label12",
+  "prop": "Caption",
+  "text": "sec.",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "Label13",
+  "cls": "TLabel",
+  "path": "formAltAz.GroupBox1.Label13",
+  "prop": "Caption",
+  "text": "Rotation",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "Label14",
+  "cls": "TLabel",
+  "path": "formAltAz.GroupBox1.Label14",
+  "prop": "Caption",
+  "text": "First Frame",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "Label15",
+  "cls": "TLabel",
+  "path": "formAltAz.GroupBox1.Label15",
+  "prop": "Caption",
+  "text": "Last Frame",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "Label16",
+  "cls": "TLabel",
+  "path": "formAltAz.GroupBox1.Label16",
+  "prop": "Caption",
+  "text": "deg.",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "Label17",
+  "cls": "TLabel",
+  "path": "formAltAz.GroupBox1.Label17",
+  "prop": "Caption",
+  "text": "deg.",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "Label18",
+  "cls": "TLabel",
+  "path": "formAltAz.GroupBox1.Label18",
+  "prop": "Hint",
+  "text": "Coarse Image Alignment",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "Label18",
+  "cls": "TLabel",
+  "path": "formAltAz.GroupBox1.Label18",
+  "prop": "Caption",
+  "text": "Field Rotation",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "checkActive",
+  "cls": "TCheckBox",
+  "path": "formAltAz.GroupBox1.checkActive",
+  "prop": "Caption",
+  "text": "Enable Field Derotation",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "btnApplyRotation",
+  "cls": "TButton",
+  "path": "formAltAz.GroupBox1.btnApplyRotation",
+  "prop": "Caption",
+  "text": "Apply",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "Label19",
+  "cls": "TLabel",
+  "path": "formAltAz.GroupBox2.Label19",
+  "prop": "Hint",
+  "text": "Coarse Image Alignment",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "Label19",
+  "cls": "TLabel",
+  "path": "formAltAz.GroupBox2.Label19",
+  "prop": "Caption",
+  "text": "Pre-Processing",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "lblBlur",
+  "cls": "TLabel",
+  "path": "formAltAz.GroupBox2.lblBlur",
+  "prop": "Hint",
+  "text": "Gradient quality estimator. Number represents scale of details, but can easily be fooled by noise if set too low",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "lblBlurMultiplier",
+  "cls": "TLabel",
+  "path": "formAltAz.GroupBox2.lblBlurMultiplier",
+  "prop": "Hint",
+  "text": "Gradient quality estimator. Number represents scale of details, but can easily be fooled by noise if set too low",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "Label21",
+  "cls": "TLabel",
+  "path": "formAltAz.GroupBox2.Label21",
+  "prop": "Caption",
+  "text": "Brightness Modifier",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "checkVerticalBlur",
+  "cls": "TCheckBox",
+  "path": "formAltAz.GroupBox2.checkVerticalBlur",
+  "prop": "Caption",
+  "text": "Vertical Blur ",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "checkOnlyHorizontalQuality",
+  "cls": "TCheckBox",
+  "path": "formAltAz.GroupBox2.checkOnlyHorizontalQuality",
+  "prop": "Caption",
+  "text": "Only Horizontal Quality (Gradient Only!)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "checkHorizontalBlur",
+  "cls": "TCheckBox",
+  "path": "formAltAz.GroupBox2.checkHorizontalBlur",
+  "prop": "Caption",
+  "text": "Horizontal Blur ",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "Label20",
+  "cls": "TLabel",
+  "path": "formAltAz.GroupBox3.Label20",
+  "prop": "Hint",
+  "text": "Coarse Image Alignment",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "Label20",
+  "cls": "TLabel",
+  "path": "formAltAz.GroupBox3.Label20",
+  "prop": "Caption",
+  "text": "Sigma Clipping",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "Label6",
+  "cls": "TLabel",
+  "path": "formAltAz.GroupBox3.Label6",
+  "prop": "Caption",
+  "text": "! only for mono recordings without drizzling !",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "checkSigmaOne",
+  "cls": "TRadioButton",
+  "path": "formAltAz.GroupBox3.checkSigmaOne",
+  "prop": "Caption",
+  "text": "Single Pass",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "checkSigmaTwo",
+  "cls": "TRadioButton",
+  "path": "formAltAz.GroupBox3.checkSigmaTwo",
+  "prop": "Caption",
+  "text": "Two Pass",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "checkSigmaNone",
+  "cls": "TRadioButton",
+  "path": "formAltAz.GroupBox3.checkSigmaNone",
+  "prop": "Caption",
+  "text": "Off",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "Memo1",
+  "cls": "TMemo",
+  "path": "formAltAz.Memo1[0]",
+  "prop": "Lines.Strings",
+  "text": "Field Rotation:",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "Memo1",
+  "cls": "TMemo",
+  "path": "formAltAz.Memo1[1]",
+  "prop": "Lines.Strings",
+  "text": "  Rotates input and output ",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "Memo1",
+  "cls": "TMemo",
+  "path": "formAltAz.Memo1[2]",
+  "prop": "Lines.Strings",
+  "text": "image between rotation first ",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "Memo1",
+  "cls": "TMemo",
+  "path": "formAltAz.Memo1[3]",
+  "prop": "Lines.Strings",
+  "text": "frame and rotation last frame. ",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "Memo1",
+  "cls": "TMemo",
+  "path": "formAltAz.Memo1[4]",
+  "prop": "Lines.Strings",
+  "text": "You can manually enter values ",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "Memo1",
+  "cls": "TMemo",
+  "path": "formAltAz.Memo1[5]",
+  "prop": "Lines.Strings",
+  "text": "under rotation as well, if first ",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "Memo1",
+  "cls": "TMemo",
+  "path": "formAltAz.Memo1[6]",
+  "prop": "Lines.Strings",
+  "text": "and last is the same, it will ",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "Memo1",
+  "cls": "TMemo",
+  "path": "formAltAz.Memo1[7]",
+  "prop": "Lines.Strings",
+  "text": "rotate each frame a fixed ",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "Memo1",
+  "cls": "TMemo",
+  "path": "formAltAz.Memo1[8]",
+  "prop": "Lines.Strings",
+  "text": "value! You can also measure ",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "Memo1",
+  "cls": "TMemo",
+  "path": "formAltAz.Memo1[9]",
+  "prop": "Lines.Strings",
+  "text": "a single rotation angle directly ",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "Memo1",
+  "cls": "TMemo",
+  "path": "formAltAz.Memo1[10]",
+  "prop": "Lines.Strings",
+  "text": "from ",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "Memo1",
+  "cls": "TMemo",
+  "path": "formAltAz.Memo1[11]",
+  "prop": "Lines.Strings",
+  "text": "the recording, by holding Alt + ",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "Memo1",
+  "cls": "TMemo",
+  "path": "formAltAz.Memo1[12]",
+  "prop": "Lines.Strings",
+  "text": "Left and Alt + Right to set the ",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "Memo1",
+  "cls": "TMemo",
+  "path": "formAltAz.Memo1[13]",
+  "prop": "Lines.Strings",
+  "text": "first and second point to ",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "Memo1",
+  "cls": "TMemo",
+  "path": "formAltAz.Memo1[14]",
+  "prop": "Lines.Strings",
+  "text": "describe the rotation angle!",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "Memo1",
+  "cls": "TMemo",
+  "path": "formAltAz.Memo1[16]",
+  "prop": "Lines.Strings",
+  "text": "Pre-Processing:",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "Memo1",
+  "cls": "TMemo",
+  "path": "formAltAz.Memo1[17]",
+  "prop": "Lines.Strings",
+  "text": "  Perform a gaussian blur in the ",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "Memo1",
+  "cls": "TMemo",
+  "path": "formAltAz.Memo1[18]",
+  "prop": "Lines.Strings",
+  "text": "vertical and/or horizontal ",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "Memo1",
+  "cls": "TMemo",
+  "path": "formAltAz.Memo1[19]",
+  "prop": "Lines.Strings",
+  "text": "direction to significantly ",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "Memo1",
+  "cls": "TMemo",
+  "path": "formAltAz.Memo1[20]",
+  "prop": "Lines.Strings",
+  "text": "improve stacking accuracy ",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "Memo1",
+  "cls": "TMemo",
+  "path": "formAltAz.Memo1[21]",
+  "prop": "Lines.Strings",
+  "text": "expecially for spectral images.",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "Memo1",
+  "cls": "TMemo",
+  "path": "formAltAz.Memo1[22]",
+  "prop": "Lines.Strings",
+  "text": "Settings ONLY aplied for the ",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "Memo1",
+  "cls": "TMemo",
+  "path": "formAltAz.Memo1[23]",
+  "prop": "Lines.Strings",
+  "text": "stages PRIOR to stacking.",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "Memo1",
+  "cls": "TMemo",
+  "path": "formAltAz.Memo1[25]",
+  "prop": "Lines.Strings",
+  "text": "Sigma Clipping:",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "Memo1",
+  "cls": "TMemo",
+  "path": "formAltAz.Memo1[26]",
+  "prop": "Lines.Strings",
+  "text": "  Performs a one or two-pass ",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "Memo1",
+  "cls": "TMemo",
+  "path": "formAltAz.Memo1[27]",
+  "prop": "Lines.Strings",
+  "text": "sigma clipping to discard +- ",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "Memo1",
+  "cls": "TMemo",
+  "path": "formAltAz.Memo1[28]",
+  "prop": "Lines.Strings",
+  "text": "10% of pixels 2 sigma away ",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "Memo1",
+  "cls": "TMemo",
+  "path": "formAltAz.Memo1[29]",
+  "prop": "Lines.Strings",
+  "text": "from the mean.",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "Label22",
+  "cls": "TLabel",
+  "path": "formAltAz.GroupBox4.Label22",
+  "prop": "Hint",
+  "text": "Coarse Image Alignment",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "Label22",
+  "cls": "TLabel",
+  "path": "formAltAz.GroupBox4.Label22",
+  "prop": "Caption",
+  "text": "Row && Column Calibration",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "lblRowColScaling",
+  "cls": "TLabel",
+  "path": "formAltAz.GroupBox4.lblRowColScaling",
+  "prop": "Hint",
+  "text": "Gradient quality estimator. Number represents scale of details, but can easily be fooled by noise if set too low",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "lblRowColPercentile",
+  "cls": "TLabel",
+  "path": "formAltAz.GroupBox4.lblRowColPercentile",
+  "prop": "Hint",
+  "text": "Gradient quality estimator. Number represents scale of details, but can easily be fooled by noise if set too low",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "Label27",
+  "cls": "TLabel",
+  "path": "formAltAz.GroupBox4.Label27",
+  "prop": "Caption",
+  "text": "Offset Percentile Sampling",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "Label28",
+  "cls": "TLabel",
+  "path": "formAltAz.GroupBox4.Label28",
+  "prop": "Caption",
+  "text": "Fixed New Background Value",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "Label23",
+  "cls": "TLabel",
+  "path": "formAltAz.GroupBox5.Label23",
+  "prop": "Hint",
+  "text": "Coarse Image Alignment",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "Label23",
+  "cls": "TLabel",
+  "path": "formAltAz.GroupBox5.Label23",
+  "prop": "Caption",
+  "text": "Debug",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "Label24",
+  "cls": "TLabel",
+  "path": "formAltAz.GroupBox5.Label24",
+  "prop": "Caption",
+  "text": "Store in Directory",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "checkWriteReferenceFrame",
+  "cls": "TCheckBox",
+  "path": "formAltAz.GroupBox5.checkWriteReferenceFrame",
+  "prop": "Caption",
+  "text": "Write reference frame as PNG",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "checkWriteBestFrame",
+  "cls": "TCheckBox",
+  "path": "formAltAz.GroupBox5.checkWriteBestFrame",
+  "prop": "Caption",
+  "text": "Write (globally) highest quality image as PNG",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMALTAZ",
+  "obj": "Edit1",
+  "cls": "TEdit",
+  "path": "formAltAz.GroupBox5.Edit1",
+  "prop": "Text",
+  "text": "debug",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMBROWSE",
+  "obj": "formBrowse",
+  "cls": "TformBrowse",
+  "path": "formBrowse",
+  "prop": "Caption",
+  "text": "Browse",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMBROWSE",
+  "obj": "checkSeqAvi",
+  "cls": "TCheckBox",
+  "path": "formBrowse.panelTop.panelTopRight.checkSeqAvi",
+  "prop": "Caption",
+  "text": "avi",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMBROWSE",
+  "obj": "checkSeqSer",
+  "cls": "TCheckBox",
+  "path": "formBrowse.panelTop.panelTopRight.checkSeqSer",
+  "prop": "Hint",
+  "text": "SER files are the preferred files to process with AutoStakkert (highly optimized)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMBROWSE",
+  "obj": "checkSeqSer",
+  "cls": "TCheckBox",
+  "path": "formBrowse.panelTop.panelTopRight.checkSeqSer",
+  "prop": "Caption",
+  "text": "ser",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMBROWSE",
+  "obj": "checkSeqMp4",
+  "cls": "TCheckBox",
+  "path": "formBrowse.panelTop.panelTopRight.checkSeqMp4",
+  "prop": "Caption",
+  "text": "mp4",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMBROWSE",
+  "obj": "radMovies",
+  "cls": "TRadioButton",
+  "path": "formBrowse.panelTop.panelTopRight.radMovies",
+  "prop": "Hint",
+  "text": "Show image sequences in the data browser",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMBROWSE",
+  "obj": "radMovies",
+  "cls": "TRadioButton",
+  "path": "formBrowse.panelTop.panelTopRight.radMovies",
+  "prop": "Caption",
+  "text": "Sequences",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMBROWSE",
+  "obj": "radImages",
+  "cls": "TRadioButton",
+  "path": "formBrowse.panelTop.panelTopRight.radImages",
+  "prop": "Hint",
+  "text": "Show images in the data browser",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMBROWSE",
+  "obj": "radImages",
+  "cls": "TRadioButton",
+  "path": "formBrowse.panelTop.panelTopRight.radImages",
+  "prop": "Caption",
+  "text": "Images",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMBROWSE",
+  "obj": "radAS3",
+  "cls": "TRadioButton",
+  "path": "formBrowse.panelTop.panelTopRight.radAS3",
+  "prop": "Hint",
+  "text": "Show .as3 session files in the databrowser",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMBROWSE",
+  "obj": "radAS3",
+  "cls": "TRadioButton",
+  "path": "formBrowse.panelTop.panelTopRight.radAS3",
+  "prop": "Caption",
+  "text": "Session files (AS3)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMBROWSE",
+  "obj": "checkClearAP",
+  "cls": "TCheckBox",
+  "path": "formBrowse.panelTop.panelTopRight.checkClearAP",
+  "prop": "Caption",
+  "text": "Clear/Reset APs on file open",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMBROWSE",
+  "obj": "checkPNG",
+  "cls": "TCheckBox",
+  "path": "formBrowse.panelTop.panelTopRight.checkPNG",
+  "prop": "Caption",
+  "text": "png",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMBROWSE",
+  "obj": "checkTiff",
+  "cls": "TCheckBox",
+  "path": "formBrowse.panelTop.panelTopRight.checkTiff",
+  "prop": "Caption",
+  "text": "tiff",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMBROWSE",
+  "obj": "checkJpeg",
+  "cls": "TCheckBox",
+  "path": "formBrowse.panelTop.panelTopRight.checkJpeg",
+  "prop": "Caption",
+  "text": "jpg",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMBROWSE",
+  "obj": "checkBmp",
+  "cls": "TCheckBox",
+  "path": "formBrowse.panelTop.panelTopRight.checkBmp",
+  "prop": "Caption",
+  "text": "bmp",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMBROWSE",
+  "obj": "checkFits",
+  "cls": "TCheckBox",
+  "path": "formBrowse.panelTop.panelTopRight.checkFits",
+  "prop": "Caption",
+  "text": "fits",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMBROWSE",
+  "obj": "radImageFolders",
+  "cls": "TRadioButton",
+  "path": "formBrowse.panelTop.panelTopRight.radImageFolders",
+  "prop": "Caption",
+  "text": "Images in directories",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMBROWSE",
+  "obj": "Button1",
+  "cls": "TButton",
+  "path": "formBrowse.panelTop.panelTopRight.Button1",
+  "prop": "Caption",
+  "text": "Select all with column value:",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMBROWSE",
+  "obj": "btnClose",
+  "cls": "TButton",
+  "path": "formBrowse.panelTop.panelTopRight.btnClose",
+  "prop": "Caption",
+  "text": "Close and Process Data",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMBROWSE",
+  "obj": "btnRefresh",
+  "cls": "TButton",
+  "path": "formBrowse.panelTop.panelTopRight.btnRefresh",
+  "prop": "Caption",
+  "text": "Refresh",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMBROWSE",
+  "obj": "checkReadMetadata",
+  "cls": "TCheckBox",
+  "path": "formBrowse.panelTop.panelTopRight.checkReadMetadata",
+  "prop": "Caption",
+  "text": "Read metadata",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMBROWSE",
+  "obj": "JvDirectoryListBox1",
+  "cls": "TJvDirectoryListBox",
+  "path": "formBrowse.panelTop.panelTopLeft.JvDirectoryListBox1",
+  "prop": "Directory",
+  "text": "c:\\program files (x86)\\embarcadero\\studio\\21.0\\bin",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMBROWSE",
+  "obj": "JvFileListBox1",
+  "cls": "TJvFileListBox",
+  "path": "formBrowse.panelTop.panelTopLeft.JvFileListBox1",
+  "prop": "Mask",
+  "text": "*.dat;*.ser;*.avi;*.as3",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMBROWSE",
+  "obj": "grid",
+  "cls": "TJvStringGrid",
+  "path": "formBrowse.panelBottom.grid",
+  "prop": "FixedFont.Name",
+  "text": "Tahoma",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMEXPORT",
+  "obj": "formExport",
+  "cls": "TformExport",
+  "path": "formExport",
+  "prop": "Caption",
+  "text": "Export",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMIMAGE",
+  "obj": "FormImage",
+  "cls": "TFormImage",
+  "path": "FormImage",
+  "prop": "Caption",
+  "text": "Frame View",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMIMAGE",
+  "obj": "lblFrame",
+  "cls": "TLabel",
+  "path": "FormImage.lblFrame",
+  "prop": "Hint",
+  "text": "Click here to clear offset (or double click on the image)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMIMAGE",
+  "obj": "lblFrame",
+  "cls": "TLabel",
+  "path": "FormImage.lblFrame",
+  "prop": "Caption",
+  "text": "Frames",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMIMAGE",
+  "obj": "lblFPS",
+  "cls": "TLabel",
+  "path": "FormImage.lblFPS",
+  "prop": "Hint",
+  "text": "FPS",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMIMAGE",
+  "obj": "btnPlay",
+  "cls": "TJvSpeedButton",
+  "path": "FormImage.btnPlay",
+  "prop": "Caption",
+  "text": "play",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMIMAGE",
+  "obj": "Label1",
+  "cls": "TLabel",
+  "path": "FormImage.PanelAP.Label1",
+  "prop": "Caption",
+  "text": " Alignment Points",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMIMAGE",
+  "obj": "lblNumAPs",
+  "cls": "TLabel",
+  "path": "FormImage.PanelAP.lblNumAPs",
+  "prop": "Caption",
+  "text": "  0 APs",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMIMAGE",
+  "obj": "btnResetAP",
+  "cls": "TButton",
+  "path": "FormImage.PanelAP.btnResetAP",
+  "prop": "Hint",
+  "text": "Remove all alignment points",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMIMAGE",
+  "obj": "btnResetAP",
+  "cls": "TButton",
+  "path": "FormImage.PanelAP.btnResetAP",
+  "prop": "Caption",
+  "text": "Clear",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMIMAGE",
+  "obj": "checkCustomSize",
+  "cls": "TCheckBox",
+  "path": "FormImage.PanelAP.checkCustomSize",
+  "prop": "Hint",
+  "text": "Manually draw an alignment point with custom dimensions",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMIMAGE",
+  "obj": "checkCustomSize",
+  "cls": "TCheckBox",
+  "path": "FormImage.PanelAP.checkCustomSize",
+  "prop": "Caption",
+  "text": "Manual Draw",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMIMAGE",
+  "obj": "lblSQRef",
+  "cls": "TLabel",
+  "path": "FormImage.PanelAP.groupMAPsize.lblSQRef",
+  "prop": "Hint",
+  "text": "Size of alignment point to add",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMIMAGE",
+  "obj": "lblAPSize",
+  "cls": "TLabel",
+  "path": "FormImage.PanelAP.groupMAPsize.lblAPSize",
+  "prop": "Caption",
+  "text": "AP Size",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMIMAGE",
+  "obj": "rad25",
+  "cls": "TRadioButton",
+  "path": "FormImage.PanelAP.groupMAPsize.rad25",
+  "prop": "Hint",
+  "text": "Size of alignment point to add",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMIMAGE",
+  "obj": "rad50",
+  "cls": "TRadioButton",
+  "path": "FormImage.PanelAP.groupMAPsize.rad50",
+  "prop": "Hint",
+  "text": "Size of alignment point to add",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMIMAGE",
+  "obj": "rad200",
+  "cls": "TRadioButton",
+  "path": "FormImage.PanelAP.groupMAPsize.rad200",
+  "prop": "Hint",
+  "text": "Size of alignment point to add",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMIMAGE",
+  "obj": "rad100",
+  "cls": "TRadioButton",
+  "path": "FormImage.PanelAP.groupMAPsize.rad100",
+  "prop": "Hint",
+  "text": "Size of alignment point to add",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMIMAGE",
+  "obj": "radCust",
+  "cls": "TRadioButton",
+  "path": "FormImage.PanelAP.groupMAPsize.radCust",
+  "prop": "Caption",
+  "text": "Custom",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMIMAGE",
+  "obj": "udAPSize2",
+  "cls": "TJvSpinEdit",
+  "path": "FormImage.PanelAP.groupMAPsize.udAPSize2",
+  "prop": "Hint",
+  "text": "Size of alignment point to add",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMIMAGE",
+  "obj": "lblRefMinBright",
+  "cls": "TLabel",
+  "path": "FormImage.PanelAP.groupAutoAP.lblRefMinBright",
+  "prop": "Hint",
+  "text": "Minimal brightness to automatically set APs",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMIMAGE",
+  "obj": "lblMinBright",
+  "cls": "TLabel",
+  "path": "FormImage.PanelAP.groupAutoAP.lblMinBright",
+  "prop": "Hint",
+  "text": "Minimal brightness to automatically set APs",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMIMAGE",
+  "obj": "lblMinBright",
+  "cls": "TLabel",
+  "path": "FormImage.PanelAP.groupAutoAP.lblMinBright",
+  "prop": "Caption",
+  "text": "Min Bright",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMIMAGE",
+  "obj": "lblAutoAP",
+  "cls": "TLabel",
+  "path": "FormImage.PanelAP.groupAutoAP.lblAutoAP",
+  "prop": "Caption",
+  "text": "Auto AP",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMIMAGE",
+  "obj": "btnPlaceAPs",
+  "cls": "TButton",
+  "path": "FormImage.PanelAP.groupAutoAP.btnPlaceAPs",
+  "prop": "Hint",
+  "text": "Automatically place APs in grid",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMIMAGE",
+  "obj": "btnPlaceAPs",
+  "cls": "TButton",
+  "path": "FormImage.PanelAP.groupAutoAP.btnPlaceAPs",
+  "prop": "Caption",
+  "text": "Place AP grid",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMIMAGE",
+  "obj": "checkReplace",
+  "cls": "TCheckBox",
+  "path": "FormImage.PanelAP.groupAutoAP.checkReplace",
+  "prop": "Hint",
+  "text": "Replace current APs instead of adding new APs",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMIMAGE",
+  "obj": "checkReplace",
+  "cls": "TCheckBox",
+  "path": "FormImage.PanelAP.groupAutoAP.checkReplace",
+  "prop": "Caption",
+  "text": "Replace",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMIMAGE",
+  "obj": "udRefMinBright2",
+  "cls": "TJvSpinEdit",
+  "path": "FormImage.PanelAP.groupAutoAP.udRefMinBright2",
+  "prop": "Hint",
+  "text": "Minimal brightness to automatically set APs",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMIMAGE",
+  "obj": "checkSaturn",
+  "cls": "TCheckBox",
+  "path": "FormImage.PanelAP.groupAutoAP.checkSaturn",
+  "prop": "Hint",
+  "text": "Relaxes AP placement",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMIMAGE",
+  "obj": "checkSaturn",
+  "cls": "TCheckBox",
+  "path": "FormImage.PanelAP.groupAutoAP.checkSaturn",
+  "prop": "Caption",
+  "text": "Close to Edge",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMIMAGE",
+  "obj": "checkDoubleAPGrid",
+  "cls": "TCheckBox",
+  "path": "FormImage.PanelAP.groupAutoAP.checkDoubleAPGrid",
+  "prop": "Hint",
+  "text": "Add APs using multiple scales",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMIMAGE",
+  "obj": "checkDoubleAPGrid",
+  "cls": "TCheckBox",
+  "path": "FormImage.PanelAP.groupAutoAP.checkDoubleAPGrid",
+  "prop": "Caption",
+  "text": "Multi-Scale",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMIMAGE",
+  "obj": "udFPS",
+  "cls": "TJvSpinEdit",
+  "path": "FormImage.udFPS",
+  "prop": "Hint",
+  "text": "FPS to play the recording",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMIMAGE",
+  "obj": "Label24",
+  "cls": "TLabel",
+  "path": "FormImage.PanelSize.Label24",
+  "prop": "Hint",
+  "text": "Click here to clear offset",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMIMAGE",
+  "obj": "Label24",
+  "cls": "TLabel",
+  "path": "FormImage.PanelSize.Label24",
+  "prop": "Caption",
+  "text": "offset",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMIMAGE",
+  "obj": "Label9",
+  "cls": "TLabel",
+  "path": "FormImage.PanelSize.Label9",
+  "prop": "Hint",
+  "text": "Set the size of the output stack (smaller = faster)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMIMAGE",
+  "obj": "Label9",
+  "cls": "TLabel",
+  "path": "FormImage.PanelSize.Label9",
+  "prop": "Caption",
+  "text": "Width",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMIMAGE",
+  "obj": "Label21",
+  "cls": "TLabel",
+  "path": "FormImage.PanelSize.Label21",
+  "prop": "Hint",
+  "text": "Set the size of the output stack (smaller = faster)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMIMAGE",
+  "obj": "Label21",
+  "cls": "TLabel",
+  "path": "FormImage.PanelSize.Label21",
+  "prop": "Caption",
+  "text": "Height",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMIMAGE",
+  "obj": "lblSetSize",
+  "cls": "TLabel",
+  "path": "FormImage.PanelSize.lblSetSize",
+  "prop": "Caption",
+  "text": "Image Size",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMIMAGE",
+  "obj": "trackWidth",
+  "cls": "TTrackBar",
+  "path": "FormImage.PanelSize.trackWidth",
+  "prop": "Hint",
+  "text": "Set the size of the output stack (smaller = faster)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMIMAGE",
+  "obj": "trackHeight",
+  "cls": "TTrackBar",
+  "path": "FormImage.PanelSize.trackHeight",
+  "prop": "Hint",
+  "text": "Set the size of the output stack (smaller = faster)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMIMAGE",
+  "obj": "checkRememberSize",
+  "cls": "TCheckBox",
+  "path": "FormImage.PanelSize.checkRememberSize",
+  "prop": "Hint",
+  "text": "Set output size as default",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMIMAGE",
+  "obj": "checkRememberSize",
+  "cls": "TCheckBox",
+  "path": "FormImage.PanelSize.checkRememberSize",
+  "prop": "Caption",
+  "text": "remember",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMIMAGE",
+  "obj": "lblW",
+  "cls": "TJvEdit",
+  "path": "FormImage.PanelSize.lblW",
+  "prop": "Hint",
+  "text": "Set the Width of the image (update on exit or click)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMIMAGE",
+  "obj": "lblH",
+  "cls": "TJvEdit",
+  "path": "FormImage.PanelSize.lblH",
+  "prop": "Hint",
+  "text": "Set the Height of the image (update on exit or click)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMIMAGE",
+  "obj": "editFrameNr",
+  "cls": "TJvEdit",
+  "path": "FormImage.editFrameNr",
+  "prop": "Hint",
+  "text": "Manually enter a frame number (starts at 1!)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMIMAGE",
+  "obj": "Label3",
+  "cls": "TLabel",
+  "path": "FormImage.PanelScaling.Label3",
+  "prop": "Caption",
+  "text": "Scaling (FIT / SER)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMIMAGE",
+  "obj": "lblValuesScaling",
+  "cls": "TLabel",
+  "path": "FormImage.PanelScaling.lblValuesScaling",
+  "prop": "Hint",
+  "text": "Input values rescaled to 0 - 65535",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMIMAGE",
+  "obj": "lblValuesScaling",
+  "cls": "TLabel",
+  "path": "FormImage.PanelScaling.lblValuesScaling",
+  "prop": "Caption",
+  "text": "Range 16bit",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMIMAGE",
+  "obj": "udScalingShift",
+  "cls": "TJvSpinEdit",
+  "path": "FormImage.PanelScaling.udScalingShift",
+  "prop": "Hint",
+  "text": "Shift left raw data values (not stable for 8-bit files!)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMIMAGE",
+  "obj": "checkAutoScale",
+  "cls": "TCheckBox",
+  "path": "FormImage.PanelScaling.checkAutoScale",
+  "prop": "Hint",
+  "text": "Automatically find scaling factor for FITs and SERs",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMIMAGE",
+  "obj": "checkAutoScale",
+  "cls": "TCheckBox",
+  "path": "FormImage.PanelScaling.checkAutoScale",
+  "prop": "Caption",
+  "text": "Auto",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMIMAGE",
+  "obj": "Label7",
+  "cls": "TLabel",
+  "path": "FormImage.panelZoom.Label7",
+  "prop": "Caption",
+  "text": " Zoom",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMIMAGE",
+  "obj": "trackZoom",
+  "cls": "TTrackBar",
+  "path": "FormImage.panelZoom.trackZoom",
+  "prop": "Hint",
+  "text": "Set the size of preview frame (does NOT change anything for stacking!)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMIMAGE",
+  "obj": "Label8",
+  "cls": "TLabel",
+  "path": "FormImage.panelViewingOptions.Label8",
+  "prop": "Caption",
+  "text": "Display Options",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMIMAGE",
+  "obj": "lblShrShow",
+  "cls": "TLabel",
+  "path": "FormImage.panelViewingOptions.lblShrShow",
+  "prop": "Caption",
+  "text": "1 x",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMIMAGE",
+  "obj": "lblDisplayScaling",
+  "cls": "TLabel",
+  "path": "FormImage.panelViewingOptions.lblDisplayScaling",
+  "prop": "Caption",
+  "text": "Brightness",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMIMAGE",
+  "obj": "udShrShow",
+  "cls": "TJvSpinEdit",
+  "path": "FormImage.panelViewingOptions.udShrShow",
+  "prop": "Hint",
+  "text": "Change image brightness during preview (effects AP placement but not further processing!)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMIMAGE",
+  "obj": "checkDrawRef",
+  "cls": "TCheckBox",
+  "path": "FormImage.panelViewingOptions.checkDrawRef",
+  "prop": "Hint",
+  "text": "Display alignment points",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMIMAGE",
+  "obj": "checkDrawRef",
+  "cls": "TCheckBox",
+  "path": "FormImage.panelViewingOptions.checkDrawRef",
+  "prop": "Caption",
+  "text": "AP",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMIMAGE",
+  "obj": "checkDrawHist",
+  "cls": "TCheckBox",
+  "path": "FormImage.panelViewingOptions.checkDrawHist",
+  "prop": "Hint",
+  "text": "Display alignment points",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMIMAGE",
+  "obj": "checkDrawHist",
+  "cls": "TCheckBox",
+  "path": "FormImage.panelViewingOptions.checkDrawHist",
+  "prop": "Caption",
+  "text": "Histogram",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMIMAGE",
+  "obj": "Label10",
+  "cls": "TLabel",
+  "path": "FormImage.panelExport.Label10",
+  "prop": "Caption",
+  "text": "Export Frame(s)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMIMAGE",
+  "obj": "lblExportFrame",
+  "cls": "TLabel",
+  "path": "FormImage.panelExport.lblExportFrame",
+  "prop": "Caption",
+  "text": "As displayed here",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMIMAGE",
+  "obj": "btnExportFrame",
+  "cls": "TButton",
+  "path": "FormImage.panelExport.btnExportFrame",
+  "prop": "Hint",
+  "text": "Export the current frame",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMIMAGE",
+  "obj": "btnExportFrame",
+  "cls": "TButton",
+  "path": "FormImage.panelExport.btnExportFrame",
+  "prop": "Caption",
+  "text": "Current",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMIMAGE",
+  "obj": "btnExportFrames",
+  "cls": "TButton",
+  "path": "FormImage.panelExport.btnExportFrames",
+  "prop": "Hint",
+  "text": "Export % of frames",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMIMAGE",
+  "obj": "lblDetails1",
+  "cls": "TLabel",
+  "path": "FormImage.Panel1.lblDetails1",
+  "prop": "Caption",
+  "text": "Frame Information",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMIMAGE",
+  "obj": "Stepsize11",
+  "cls": "TMenuItem",
+  "path": "FormImage.popupMenuRange.Stepsize11",
+  "prop": "Caption",
+  "text": "Step 1",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMIMAGE",
+  "obj": "Stepsize21",
+  "cls": "TMenuItem",
+  "path": "FormImage.popupMenuRange.Stepsize21",
+  "prop": "Caption",
+  "text": "Step 2",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMIMAGE",
+  "obj": "Stepsize41",
+  "cls": "TMenuItem",
+  "path": "FormImage.popupMenuRange.Stepsize41",
+  "prop": "Caption",
+  "text": "Step 4",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "FormMain",
+  "cls": "TFormMain",
+  "path": "FormMain",
+  "prop": "Caption",
+  "text": "Open your file(s)  -  (Images and folders can also be dragged and dropped onto main forms!)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "lblLimit",
+  "cls": "TLabel",
+  "path": "FormMain.lblLimit",
+  "prop": "Hint",
+  "text": "Shift + drag on quality graph to set limit, or click to enter manually.",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "lblLimit",
+  "cls": "TLabel",
+  "path": "FormMain.lblLimit",
+  "prop": "Caption",
+  "text": "  Limit",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "lblDisplayExpand",
+  "cls": "TLabel",
+  "path": "FormMain.lblDisplayExpand",
+  "prop": "Hint",
+  "text": "Expand current recording into sub-recordings",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "lblDisplayExpand",
+  "cls": "TLabel",
+  "path": "FormMain.lblDisplayExpand",
+  "prop": "Caption",
+  "text": "  Expand",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Label12",
+  "cls": "TLabel",
+  "path": "FormMain.Label12",
+  "prop": "Caption",
+  "text": "Log",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "lblProgress_Surface",
+  "cls": "TLabel",
+  "path": "FormMain.gbInformation.lblProgress_Surface",
+  "prop": "Caption",
+  "text": "Surface Stabilization",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "lblProgress_Buffer",
+  "cls": "TLabel",
+  "path": "FormMain.gbInformation.lblProgress_Buffer",
+  "prop": "Caption",
+  "text": "Buffering and Analysis",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "lblProgress_Align",
+  "cls": "TLabel",
+  "path": "FormMain.gbInformation.lblProgress_Align",
+  "prop": "Caption",
+  "text": "Alignment",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "lblProgress_Stack",
+  "cls": "TLabel",
+  "path": "FormMain.gbInformation.lblProgress_Stack",
+  "prop": "Caption",
+  "text": "Stacking",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "lblProgress_MAP1",
+  "cls": "TLabel",
+  "path": "FormMain.gbInformation.lblProgress_MAP1",
+  "prop": "Caption",
+  "text": "MAP Analysis",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "lblProgress_MAP2",
+  "cls": "TLabel",
+  "path": "FormMain.gbInformation.lblProgress_MAP2",
+  "prop": "Caption",
+  "text": "MAP Recombination",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "lblProgress_Reference",
+  "cls": "TLabel",
+  "path": "FormMain.gbInformation.lblProgress_Reference",
+  "prop": "Caption",
+  "text": "Reference Frame",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "lblMemory",
+  "cls": "TLabel",
+  "path": "FormMain.gbInformation.lblMemory",
+  "prop": "Hint",
+  "text": "Current memory usage of the program (it will try to not use more than what is available - turn off buffering if you encounter problems!)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "lblMemory",
+  "cls": "TLabel",
+  "path": "FormMain.gbInformation.lblMemory",
+  "prop": "Caption",
+  "text": "memory information",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "ImageQuality",
+  "cls": "TImage",
+  "path": "FormMain.gbInformation.ImageQuality",
+  "prop": "Hint",
+  "text": "After analysis, this graph shows the quality of the frames (green line is ordered)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "lblCores",
+  "cls": "TLabel",
+  "path": "FormMain.gbInformation.lblCores",
+  "prop": "Caption",
+  "text": "asdasd",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "lblThreads",
+  "cls": "TLabel",
+  "path": "FormMain.gbInformation.lblThreads",
+  "prop": "Hint",
+  "text": "Click to set optimal amount of threads",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "lblThreads",
+  "cls": "TLabel",
+  "path": "FormMain.gbInformation.lblThreads",
+  "prop": "Caption",
+  "text": "Threads",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "lblMemory2",
+  "cls": "TLabel",
+  "path": "FormMain.gbInformation.lblMemory2",
+  "prop": "Hint",
+  "text": "Current memory usage of the program (it will try to not use more than what is available - turn off buffering if you encounter problems!)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "lblMemory2",
+  "cls": "TLabel",
+  "path": "FormMain.gbInformation.lblMemory2",
+  "prop": "Caption",
+  "text": "memory information 2",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Label19",
+  "cls": "TLabel",
+  "path": "FormMain.gbInformation.Label19",
+  "prop": "Caption",
+  "text": "Status",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Label32",
+  "cls": "TLabel",
+  "path": "FormMain.gbInformation.Label32",
+  "prop": "Caption",
+  "text": "Label32",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "lblSSE2",
+  "cls": "TLabel",
+  "path": "FormMain.gbInformation.lblSSE2",
+  "prop": "Caption",
+  "text": "SSE",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "imFFmpeg",
+  "cls": "TImage",
+  "path": "FormMain.gbInformation.imFFmpeg",
+  "prop": "Hint",
+  "text": "FFmpeg.exe found. AS!3 will try to use FFmpeg to convert files it otherwise can't open.",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "lblWorkingDirectory",
+  "cls": "TLabel",
+  "path": "FormMain.gbInformation.lblWorkingDirectory",
+  "prop": "Hint",
+  "text": "Working directory (directory containing currently open container)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "lblWorkingDirectory",
+  "cls": "TLabel",
+  "path": "FormMain.gbInformation.lblWorkingDirectory",
+  "prop": "Caption",
+  "text": "working directory",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Label11",
+  "cls": "TLabel",
+  "path": "FormMain.gbInformation.Label11",
+  "prop": "Caption",
+  "text": "Label11",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "imDetect",
+  "cls": "TImage",
+  "path": "FormMain.gbInformation.imDetect",
+  "prop": "Hint",
+  "text": "AutoStakkert session can automatically be sent to Detect.exe for impact detection! Yay, Science!",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "btnCancel",
+  "cls": "TButton",
+  "path": "FormMain.gbInformation.btnCancel",
+  "prop": "Hint",
+  "text": "Press to cancel processing",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "btnCancel",
+  "cls": "TButton",
+  "path": "FormMain.gbInformation.btnCancel",
+  "prop": "Caption",
+  "text": "Cancel...",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "checkMonitorFolder",
+  "cls": "TCheckBox",
+  "path": "FormMain.gbInformation.checkMonitorFolder",
+  "prop": "Caption",
+  "text": "Monitor Folder",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "udThreadCount",
+  "cls": "TJvSpinEdit",
+  "path": "FormMain.gbInformation.udThreadCount",
+  "prop": "Hint",
+  "text": "Set number of threads manually. (click  on the label to the left to set optimal amount of threads)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "CheckBox2",
+  "cls": "TCheckBox",
+  "path": "FormMain.gbInformation.CheckBox2",
+  "prop": "Caption",
+  "text": "Gamme Power",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "btnRGBalign",
+  "cls": "TButton",
+  "path": "FormMain.gbInformation.btnRGBalign",
+  "prop": "Caption",
+  "text": "RGB Align Image",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "CheckBox3",
+  "cls": "TCheckBox",
+  "path": "FormMain.gbInformation.CheckBox3",
+  "prop": "Caption",
+  "text": "Shape",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Button4",
+  "cls": "TButton",
+  "path": "FormMain.gbInformation.Button4",
+  "prop": "Caption",
+  "text": "Groups",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Button7",
+  "cls": "TButton",
+  "path": "FormMain.gbInformation.Button7",
+  "prop": "Caption",
+  "text": "DeadFile",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "btnPause",
+  "cls": "TButton",
+  "path": "FormMain.gbInformation.btnPause",
+  "prop": "Hint",
+  "text": "Press to pause/resume processing",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "btnPause",
+  "cls": "TButton",
+  "path": "FormMain.gbInformation.btnPause",
+  "prop": "Caption",
+  "text": "Pause",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "btnSurfaceAnchor",
+  "cls": "TButton",
+  "path": "FormMain.gbInformation.btnSurfaceAnchor",
+  "prop": "Caption",
+  "text": "Surface Anchor",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "checkSendToDetect",
+  "cls": "TCheckBox",
+  "path": "FormMain.gbInformation.checkSendToDetect",
+  "prop": "Hint",
+  "text": "Enable or disable DeTeCt impact detection",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Button2",
+  "cls": "TButton",
+  "path": "FormMain.gbInformation.Button2",
+  "prop": "Caption",
+  "text": "Debug 1",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Button6",
+  "cls": "TButton",
+  "path": "FormMain.gbInformation.Button6",
+  "prop": "Caption",
+  "text": "Debug 2",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "btnOpenFiles",
+  "cls": "TButton",
+  "path": "FormMain.btnOpenFiles",
+  "prop": "Hint",
+  "text": "You can also drag & drop files or folders with BMP,.TIF,FIT,JPG or PNG images to this form!",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "btnOpenFiles",
+  "cls": "TButton",
+  "path": "FormMain.btnOpenFiles",
+  "prop": "Caption",
+  "text": "1) Open (old)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "lblCog",
+  "cls": "TLabel",
+  "path": "FormMain.gbImageStabilization.lblCog",
+  "prop": "Hint",
+  "text": "Background Value",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "lblCogInfo",
+  "cls": "TLabel",
+  "path": "FormMain.gbImageStabilization.lblCogInfo",
+  "prop": "Hint",
+  "text": "Background Value",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "lblCogInfo",
+  "cls": "TLabel",
+  "path": "FormMain.gbImageStabilization.lblCogInfo",
+  "prop": "Caption",
+  "text": "thresh.",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "lblCategoryImageStabilization",
+  "cls": "TLabel",
+  "path": "FormMain.gbImageStabilization.lblCategoryImageStabilization",
+  "prop": "Hint",
+  "text": "Coarse Image Alignment",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "lblCategoryImageStabilization",
+  "cls": "TLabel",
+  "path": "FormMain.gbImageStabilization.lblCategoryImageStabilization",
+  "prop": "Caption",
+  "text": "Image Stabilization",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "trackCogThreshold",
+  "cls": "TTrackBar",
+  "path": "FormMain.gbImageStabilization.trackCogThreshold",
+  "prop": "Hint",
+  "text": "Set the background value manually",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "checkDynamicThreshold",
+  "cls": "TCheckBox",
+  "path": "FormMain.gbImageStabilization.checkDynamicThreshold",
+  "prop": "Hint",
+  "text": "(recommended) Automaticaly determine the COG background value",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "checkDynamicThreshold",
+  "cls": "TCheckBox",
+  "path": "FormMain.gbImageStabilization.checkDynamicThreshold",
+  "prop": "Caption",
+  "text": "Dynamic Background",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "checkSurface",
+  "cls": "TRadioButton",
+  "path": "FormMain.gbImageStabilization.checkSurface",
+  "prop": "Hint",
+  "text": "For Solar, Lunar, and Deepsky recordings",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "checkSurface",
+  "cls": "TRadioButton",
+  "path": "FormMain.gbImageStabilization.checkSurface",
+  "prop": "Caption",
+  "text": "Surface",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "checkPlanet",
+  "cls": "TRadioButton",
+  "path": "FormMain.gbImageStabilization.checkPlanet",
+  "prop": "Hint",
+  "text": "For Planetary recordings",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "checkPlanet",
+  "cls": "TRadioButton",
+  "path": "FormMain.gbImageStabilization.checkPlanet",
+  "prop": "Caption",
+  "text": "Planet (COG)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "radioMaximumSize",
+  "cls": "TRadioButton",
+  "path": "FormMain.gbImageStabilization.panelSurfaceSize.radioMaximumSize",
+  "prop": "Hint",
+  "text": "Maximum possible image size (edges will contain less data)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "radioMaximumSize",
+  "cls": "TRadioButton",
+  "path": "FormMain.gbImageStabilization.panelSurfaceSize.radioMaximumSize",
+  "prop": "Caption",
+  "text": "Expand",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "radioOptimalSize",
+  "cls": "TRadioButton",
+  "path": "FormMain.gbImageStabilization.panelSurfaceSize.radioOptimalSize",
+  "prop": "Hint",
+  "text": "Cropped image size",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "radioOptimalSize",
+  "cls": "TRadioButton",
+  "path": "FormMain.gbImageStabilization.panelSurfaceSize.radioOptimalSize",
+  "prop": "Caption",
+  "text": "Crop",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "checkAutoSize",
+  "cls": "TCheckBox",
+  "path": "FormMain.gbImageStabilization.panelSurfaceSize.checkAutoSize",
+  "prop": "Caption",
+  "text": "Find Size",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "checkSurfaceAccuracy",
+  "cls": "TCheckBox",
+  "path": "FormMain.gbImageStabilization.panelSurfaceSize.checkSurfaceAccuracy",
+  "prop": "Hint",
+  "text": "Slower, but more accurate tracking especially for jumpy recordings",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "checkSurfaceAccuracy",
+  "cls": "TCheckBox",
+  "path": "FormMain.gbImageStabilization.panelSurfaceSize.checkSurfaceAccuracy",
+  "prop": "Caption",
+  "text": "Improved Tracking",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "checkNoAlignment",
+  "cls": "TCheckBox",
+  "path": "FormMain.gbImageStabilization.panelSurfaceSize.checkNoAlignment",
+  "prop": "Hint",
+  "text": "Completely disable image stabilization",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "checkNoAlignment",
+  "cls": "TCheckBox",
+  "path": "FormMain.gbImageStabilization.panelSurfaceSize.checkNoAlignment",
+  "prop": "Caption",
+  "text": "Disable Stabilization",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "checkFindAnchor",
+  "cls": "TCheckBox",
+  "path": "FormMain.gbImageStabilization.panelSurfaceSize.checkFindAnchor",
+  "prop": "Hint",
+  "text": "Automatically find surface anchor point (for each batch recording)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "checkFindAnchor",
+  "cls": "TCheckBox",
+  "path": "FormMain.gbImageStabilization.panelSurfaceSize.checkFindAnchor",
+  "prop": "Caption",
+  "text": "Find Anchor",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "lblCategoryQualityEstimation",
+  "cls": "TLabel",
+  "path": "FormMain.gbQualityEstimation.lblCategoryQualityEstimation",
+  "prop": "Caption",
+  "text": "Quality Estimator",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "lblGradientSize",
+  "cls": "TLabel",
+  "path": "FormMain.gbQualityEstimation.panelGradient.lblGradientSize",
+  "prop": "Hint",
+  "text": "Use higher noise robust numbers for noisier data",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Label4",
+  "cls": "TLabel",
+  "path": "FormMain.gbQualityEstimation.panelGradient.Label4",
+  "prop": "Hint",
+  "text": "Gradient quality estimator. Number represents scale of details, but can easily be fooled by noise if set too low",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Label4",
+  "cls": "TLabel",
+  "path": "FormMain.gbQualityEstimation.panelGradient.Label4",
+  "prop": "Caption",
+  "text": "Noise Robust",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Label23",
+  "cls": "TLabel",
+  "path": "FormMain.gbQualityEstimation.panelGradient.Label23",
+  "prop": "Caption",
+  "text": "normal setting",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "udGradient2",
+  "cls": "TJvSpinEdit",
+  "path": "FormMain.gbQualityEstimation.panelGradient.udGradient2",
+  "prop": "Hint",
+  "text": "Use higher noise robust numbers for noisier data",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "radLocalQuality",
+  "cls": "TRadioButton",
+  "path": "FormMain.gbQualityEstimation.panelGradient.radLocalQuality",
+  "prop": "Hint",
+  "text": "Quality is determined around each AP (every AP uses a different subset of frames!)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "radLocalQuality",
+  "cls": "TRadioButton",
+  "path": "FormMain.gbQualityEstimation.panelGradient.radLocalQuality",
+  "prop": "Caption",
+  "text": "Local     ( AP )",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "radGlobalQuality",
+  "cls": "TRadioButton",
+  "path": "FormMain.gbQualityEstimation.panelGradient.radGlobalQuality",
+  "prop": "Hint",
+  "text": "Quality is determined for the entire frame (each AP uses the same subset of frames to stack)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "radGlobalQuality",
+  "cls": "TRadioButton",
+  "path": "FormMain.gbQualityEstimation.panelGradient.radGlobalQuality",
+  "prop": "Caption",
+  "text": "Global    ( Frame )",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "checkAutoQuality",
+  "cls": "TCheckBox",
+  "path": "FormMain.gbQualityEstimation.panelGradient.checkAutoQuality",
+  "prop": "Hint",
+  "text": "Automatically select quality estimator settings based on noise statiststics",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "checkAutoQuality",
+  "cls": "TCheckBox",
+  "path": "FormMain.gbQualityEstimation.panelGradient.checkAutoQuality",
+  "prop": "Caption",
+  "text": "Automatic",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Label14",
+  "cls": "TLabel",
+  "path": "FormMain.Panel2.gbStackOptions.Label14",
+  "prop": "Caption",
+  "text": "Frame percentage to stack:",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Label15",
+  "cls": "TLabel",
+  "path": "FormMain.Panel2.gbStackOptions.Label15",
+  "prop": "Caption",
+  "text": "Number of frames to stack:",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Label22",
+  "cls": "TLabel",
+  "path": "FormMain.Panel2.gbStackOptions.Label22",
+  "prop": "Caption",
+  "text": "Free field",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "lblBlendCaption",
+  "cls": "TLabel",
+  "path": "FormMain.Panel2.gbStackOptions.lblBlendCaption",
+  "prop": "Hint",
+  "text": "Blend in the Raw stack",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "lblBlendCaption",
+  "cls": "TLabel",
+  "path": "FormMain.Panel2.gbStackOptions.lblBlendCaption",
+  "prop": "Caption",
+  "text": "Blend RAW for",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "lblBlend",
+  "cls": "TLabel",
+  "path": "FormMain.Panel2.gbStackOptions.lblBlend",
+  "prop": "Hint",
+  "text": "Blend in the Raw stack",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "lblCategoryStackOptions",
+  "cls": "TLabel",
+  "path": "FormMain.Panel2.gbStackOptions.lblCategoryStackOptions",
+  "prop": "Caption",
+  "text": "Stack Options",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "lblStackBright",
+  "cls": "TLabel",
+  "path": "FormMain.Panel2.gbStackOptions.lblStackBright",
+  "prop": "Hint",
+  "text": "Normalize the brightness of the resulting stack (both dark and white points)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "checkNormBrightnessStack",
+  "cls": "TCheckBox",
+  "path": "FormMain.Panel2.gbStackOptions.checkNormBrightnessStack",
+  "prop": "Hint",
+  "text": "Normalize the brightness of the resulting stack (both dark and white points)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "checkNormBrightnessStack",
+  "cls": "TCheckBox",
+  "path": "FormMain.Panel2.gbStackOptions.checkNormBrightnessStack",
+  "prop": "Caption",
+  "text": "Normalize Stack",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "radioTIF",
+  "cls": "TRadioButton",
+  "path": "FormMain.Panel2.gbStackOptions.radioTIF",
+  "prop": "Hint",
+  "text": "Save as 16-bit/channel TIF (uncompressed)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "radioTIF",
+  "cls": "TRadioButton",
+  "path": "FormMain.Panel2.gbStackOptions.radioTIF",
+  "prop": "Caption",
+  "text": "TIF",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "radioPNG",
+  "cls": "TRadioButton",
+  "path": "FormMain.Panel2.gbStackOptions.radioPNG",
+  "prop": "Hint",
+  "text": "Save as 16-bit/channel PNG (lossless)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "radioPNG",
+  "cls": "TRadioButton",
+  "path": "FormMain.Panel2.gbStackOptions.radioPNG",
+  "prop": "Caption",
+  "text": "PNG",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "tSaveF1",
+  "cls": "TJvEdit",
+  "path": "FormMain.Panel2.gbStackOptions.tSaveF1",
+  "prop": "Hint",
+  "text": "A stack will be produced when this amount of frames were processed",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "tSaveF2",
+  "cls": "TJvEdit",
+  "path": "FormMain.Panel2.gbStackOptions.tSaveF2",
+  "prop": "Hint",
+  "text": "A stack will be produced when this amount of frames were processed",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "tSaveF3",
+  "cls": "TJvEdit",
+  "path": "FormMain.Panel2.gbStackOptions.tSaveF3",
+  "prop": "Hint",
+  "text": "A stack will be produced when this amount of frames were processed",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "tSaveP1",
+  "cls": "TJvEdit",
+  "path": "FormMain.Panel2.gbStackOptions.tSaveP1",
+  "prop": "Hint",
+  "text": "A stack will be produced when this % of frames has been processed",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "tSaveP2",
+  "cls": "TJvEdit",
+  "path": "FormMain.Panel2.gbStackOptions.tSaveP2",
+  "prop": "Hint",
+  "text": "A stack will be produced when this % of frames has been processed",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "tSaveP3",
+  "cls": "TJvEdit",
+  "path": "FormMain.Panel2.gbStackOptions.tSaveP3",
+  "prop": "Hint",
+  "text": "A stack will be produced when this % of frames has been processed",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "tSaveF4",
+  "cls": "TJvEdit",
+  "path": "FormMain.Panel2.gbStackOptions.tSaveF4",
+  "prop": "Hint",
+  "text": "A stack will be produced when this amount of frames were processed",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "tSaveP4",
+  "cls": "TJvEdit",
+  "path": "FormMain.Panel2.gbStackOptions.tSaveP4",
+  "prop": "Hint",
+  "text": "A stack will be produced when this % of frames has been processed",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "checkOutputConvolved",
+  "cls": "TCheckBox",
+  "path": "FormMain.Panel2.gbStackOptions.checkOutputConvolved",
+  "prop": "Hint",
+  "text": "Also save sharpened images (for previewing)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "checkOutputConvolved",
+  "cls": "TCheckBox",
+  "path": "FormMain.Panel2.gbStackOptions.checkOutputConvolved",
+  "prop": "Caption",
+  "text": "Sharpened",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "checkFolders",
+  "cls": "TCheckBox",
+  "path": "FormMain.Panel2.gbStackOptions.checkFolders",
+  "prop": "Hint",
+  "text": "Save output stacks in folders",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "checkFolders",
+  "cls": "TCheckBox",
+  "path": "FormMain.Panel2.gbStackOptions.checkFolders",
+  "prop": "Caption",
+  "text": "Save in Folders",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "editOutputPrefix",
+  "cls": "TJvEdit",
+  "path": "FormMain.Panel2.gbStackOptions.editOutputPrefix",
+  "prop": "Hint",
+  "text": "Add a prefix to each stacks filename",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "udStackBrightness2",
+  "cls": "TJvSpinEdit",
+  "path": "FormMain.Panel2.gbStackOptions.udStackBrightness2",
+  "prop": "Hint",
+  "text": "Normalize the brightness of the resulting stack (both dark and white points)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "udBlend2",
+  "cls": "TJvSpinEdit",
+  "path": "FormMain.Panel2.gbStackOptions.udBlend2",
+  "prop": "Hint",
+  "text": "Blend in the Raw stack",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "btnMoreFileOptions",
+  "cls": "TButton",
+  "path": "FormMain.Panel2.gbStackOptions.btnMoreFileOptions",
+  "prop": "Hint",
+  "text": "Show advanced filenaming and stack file options.",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "btnMoreFileOptions",
+  "cls": "TButton",
+  "path": "FormMain.Panel2.gbStackOptions.btnMoreFileOptions",
+  "prop": "Caption",
+  "text": "Output Options",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "radioFIT",
+  "cls": "TRadioButton",
+  "path": "FormMain.Panel2.gbStackOptions.radioFIT",
+  "prop": "Hint",
+  "text": "Save as 32-bit/channel FIT (science!)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "radioFIT",
+  "cls": "TRadioButton",
+  "path": "FormMain.Panel2.gbStackOptions.radioFIT",
+  "prop": "Caption",
+  "text": "FIT",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "checkRGBalign",
+  "cls": "TCheckBox",
+  "path": "FormMain.Panel2.gbStackOptions.checkRGBalign",
+  "prop": "Hint",
+  "text": "Align RGB-stack on subpixel level after stacking, based on outline of all APs (uses resampling)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "checkRGBalign",
+  "cls": "TCheckBox",
+  "path": "FormMain.Panel2.gbStackOptions.checkRGBalign",
+  "prop": "Caption",
+  "text": "RGB Align",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Memo5",
+  "cls": "TMemo",
+  "path": "FormMain.Panel2.gbStackOptions.Memo5[0]",
+  "prop": "Lines.Strings",
+  "text": "Memo5",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "lblSO_r",
+  "cls": "TLabel",
+  "path": "FormMain.Panel2.gbStackOptions.panelRGB.lblSO_r",
+  "prop": "Hint",
+  "text": "Automatic RGB/Grayscale output (FIT always automatic)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "lblSO_g",
+  "cls": "TLabel",
+  "path": "FormMain.Panel2.gbStackOptions.panelRGB.lblSO_g",
+  "prop": "Hint",
+  "text": "Automatic RGB/Grayscale output (FIT always automatic)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "lblSO_b",
+  "cls": "TLabel",
+  "path": "FormMain.Panel2.gbStackOptions.panelRGB.lblSO_b",
+  "prop": "Hint",
+  "text": "Automatic RGB/Grayscale output (FIT always automatic)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "btnProcess",
+  "cls": "TButton",
+  "path": "FormMain.Panel2.btnProcess",
+  "prop": "Hint",
+  "text": "Checked all settings? Then go ahead and process!",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "btnProcess",
+  "cls": "TButton",
+  "path": "FormMain.Panel2.btnProcess",
+  "prop": "Caption",
+  "text": "3) Stack",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "lblDrizzle",
+  "cls": "TLabel",
+  "path": "FormMain.Panel2.gbAdvanced.lblDrizzle",
+  "prop": "Caption",
+  "text": "Drizzle",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "lblCategoryAdvancedSettings",
+  "cls": "TLabel",
+  "path": "FormMain.Panel2.gbAdvanced.lblCategoryAdvancedSettings",
+  "prop": "Caption",
+  "text": "Super Resolution",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "lblResample",
+  "cls": "TLabel",
+  "path": "FormMain.Panel2.gbAdvanced.lblResample",
+  "prop": "Caption",
+  "text": "Resample",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Label9",
+  "cls": "TLabel",
+  "path": "FormMain.Panel2.gbAdvanced.Label9",
+  "prop": "Caption",
+  "text": "SSR",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "checkDrizzle30",
+  "cls": "TRadioButton",
+  "path": "FormMain.Panel2.gbAdvanced.checkDrizzle30",
+  "prop": "Hint",
+  "text": "Save 300% drizzle file",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "checkDrizzle30",
+  "cls": "TRadioButton",
+  "path": "FormMain.Panel2.gbAdvanced.checkDrizzle30",
+  "prop": "Caption",
+  "text": "3.0 X",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "checkIgnoreBlack",
+  "cls": "TCheckBox",
+  "path": "FormMain.Panel2.gbAdvanced.checkIgnoreBlack",
+  "prop": "Caption",
+  "text": "Transparant Black Pixels",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "checkHQRefine",
+  "cls": "TCheckBox",
+  "path": "FormMain.Panel2.gbAdvanced.checkHQRefine",
+  "prop": "Hint",
+  "text": "Finer alignment, but also a bit slower. Usually worthwhile on good data.",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "checkHQRefine",
+  "cls": "TCheckBox",
+  "path": "FormMain.Panel2.gbAdvanced.checkHQRefine",
+  "prop": "Caption",
+  "text": "HQ Refine",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "checkDrizzleNone",
+  "cls": "TRadioButton",
+  "path": "FormMain.Panel2.gbAdvanced.checkDrizzleNone",
+  "prop": "Hint",
+  "text": "recommended",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "checkDrizzleNone",
+  "cls": "TRadioButton",
+  "path": "FormMain.Panel2.gbAdvanced.checkDrizzleNone",
+  "prop": "Caption",
+  "text": "Off",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "checkDrizzle15",
+  "cls": "TRadioButton",
+  "path": "FormMain.Panel2.gbAdvanced.checkDrizzle15",
+  "prop": "Hint",
+  "text": "Only recommended for undersampled images (drizzle 3x, resize to 1.5x)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "checkDrizzle15",
+  "cls": "TRadioButton",
+  "path": "FormMain.Panel2.gbAdvanced.checkDrizzle15",
+  "prop": "Caption",
+  "text": "1.5 X",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "checkResample20",
+  "cls": "TRadioButton",
+  "path": "FormMain.Panel2.gbAdvanced.checkResample20",
+  "prop": "Hint",
+  "text": "Resample frames during stacking (only for monochrome recordings!)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "checkResample20",
+  "cls": "TRadioButton",
+  "path": "FormMain.Panel2.gbAdvanced.checkResample20",
+  "prop": "Caption",
+  "text": "2.0 X",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "checkResample15",
+  "cls": "TRadioButton",
+  "path": "FormMain.Panel2.gbAdvanced.checkResample15",
+  "prop": "Hint",
+  "text": "Resample frames during stacking (only for monochrome recordings!)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "checkResample15",
+  "cls": "TRadioButton",
+  "path": "FormMain.Panel2.gbAdvanced.checkResample15",
+  "prop": "Caption",
+  "text": "1.5 X",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "checkResample30",
+  "cls": "TRadioButton",
+  "path": "FormMain.Panel2.gbAdvanced.checkResample30",
+  "prop": "Hint",
+  "text": "Resample frames during stacking (only for monochrome recordings!)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "checkResample30",
+  "cls": "TRadioButton",
+  "path": "FormMain.Panel2.gbAdvanced.checkResample30",
+  "prop": "Caption",
+  "text": "3.0 X",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "checkResample10",
+  "cls": "TRadioButton",
+  "path": "FormMain.Panel2.gbAdvanced.checkResample10",
+  "prop": "Hint",
+  "text": "Resample frames during stacking (only for monochrome recordings!)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "checkResample10",
+  "cls": "TRadioButton",
+  "path": "FormMain.Panel2.gbAdvanced.checkResample10",
+  "prop": "Caption",
+  "text": "1.0 X",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "btnAnalyze",
+  "cls": "TButton",
+  "path": "FormMain.btnAnalyze",
+  "prop": "Hint",
+  "text": "Usually a good idea to analyze the recording before processing",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "btnAnalyze",
+  "cls": "TButton",
+  "path": "FormMain.btnAnalyze",
+  "prop": "Caption",
+  "text": "2) Analyse",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Label2",
+  "cls": "TLabel",
+  "path": "FormMain.gbReferenceFrame.Label2",
+  "prop": "Caption",
+  "text": "Frames",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "lblCategoryReferenceFrame",
+  "cls": "TLabel",
+  "path": "FormMain.gbReferenceFrame.lblCategoryReferenceFrame",
+  "prop": "Caption",
+  "text": "Reference Frame",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Label27",
+  "cls": "TLabel",
+  "path": "FormMain.gbReferenceFrame.Label27",
+  "prop": "Hint",
+  "text": "If 100%, then all frames are choosen, if 10%, only the central 10% of the recording is used!",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Label27",
+  "cls": "TLabel",
+  "path": "FormMain.gbReferenceFrame.Label27",
+  "prop": "Caption",
+  "text": " % around center",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "trackRefCount",
+  "cls": "TTrackBar",
+  "path": "FormMain.gbReferenceFrame.trackRefCount",
+  "prop": "Hint",
+  "text": "Set the amount of frames manually",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "checkRestack",
+  "cls": "TCheckBox",
+  "path": "FormMain.gbReferenceFrame.checkRestack",
+  "prop": "Hint",
+  "text": "Performs double alignment and stacking to improve the reference frame (takes more time)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "checkRestack",
+  "cls": "TCheckBox",
+  "path": "FormMain.gbReferenceFrame.checkRestack",
+  "prop": "Caption",
+  "text": "Double Stack Reference",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "editRefCount",
+  "cls": "TJvEdit",
+  "path": "FormMain.gbReferenceFrame.editRefCount",
+  "prop": "Hint",
+  "text": "Set the amount of frames manually",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "radRefAuto",
+  "cls": "TRadioButton",
+  "path": "FormMain.gbReferenceFrame.radRefAuto",
+  "prop": "Hint",
+  "text": "Build reference frame using 50% best frames",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "radRefAuto",
+  "cls": "TRadioButton",
+  "path": "FormMain.gbReferenceFrame.radRefAuto",
+  "prop": "Caption",
+  "text": "Automatic",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "radRefManual",
+  "cls": "TRadioButton",
+  "path": "FormMain.gbReferenceFrame.radRefManual",
+  "prop": "Hint",
+  "text": "Build reference frame from best x number of frames",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "radRefManual",
+  "cls": "TRadioButton",
+  "path": "FormMain.gbReferenceFrame.radRefManual",
+  "prop": "Caption",
+  "text": "Manual",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "udReferenceMidpointPercentage",
+  "cls": "TJvSpinEdit",
+  "path": "FormMain.gbReferenceFrame.udReferenceMidpointPercentage",
+  "prop": "Hint",
+  "text": "If 100%, then all frames are choosen, if 10%, only the central 10% of the recording is used for the reference frame.",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Label1",
+  "cls": "TLabel",
+  "path": "FormMain.panelExpandRecording.Label1",
+  "prop": "Caption",
+  "text": "min max",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Label6",
+  "cls": "TLabel",
+  "path": "FormMain.panelExpandRecording.Label6",
+  "prop": "Caption",
+  "text": "between",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Label7",
+  "cls": "TLabel",
+  "path": "FormMain.panelExpandRecording.Label7",
+  "prop": "Caption",
+  "text": "# frames",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Label17",
+  "cls": "TLabel",
+  "path": "FormMain.panelExpandRecording.Label17",
+  "prop": "Caption",
+  "text": " Expand Recording",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Label28",
+  "cls": "TLabel",
+  "path": "FormMain.panelExpandRecording.Label28",
+  "prop": "Caption",
+  "text": " X ",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "editExpandMin",
+  "cls": "TJvEdit",
+  "path": "FormMain.panelExpandRecording.editExpandMin",
+  "prop": "Hint",
+  "text": "min frame number",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "editExpandMax",
+  "cls": "TJvEdit",
+  "path": "FormMain.panelExpandRecording.editExpandMax",
+  "prop": "Hint",
+  "text": "max frame number",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "editExpandInterval",
+  "cls": "TJvEdit",
+  "path": "FormMain.panelExpandRecording.editExpandInterval",
+  "prop": "Hint",
+  "text": "max frame number",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "editExpandFrames",
+  "cls": "TJvEdit",
+  "path": "FormMain.panelExpandRecording.editExpandFrames",
+  "prop": "Hint",
+  "text": "frames per interval",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "btnExpand",
+  "cls": "TButton",
+  "path": "FormMain.panelExpandRecording.btnExpand",
+  "prop": "Caption",
+  "text": "Expand",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Label24",
+  "cls": "TLabel",
+  "path": "FormMain.panelLimitFrames.Label24",
+  "prop": "Caption",
+  "text": " Limit Frames",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Label18",
+  "cls": "TLabel",
+  "path": "FormMain.panelLimitFrames.Label18",
+  "prop": "Caption",
+  "text": "Min frame #",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Label21",
+  "cls": "TLabel",
+  "path": "FormMain.panelLimitFrames.Label21",
+  "prop": "Caption",
+  "text": "Max frame #",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Label20",
+  "cls": "TLabel",
+  "path": "FormMain.panelLimitFrames.Label20",
+  "prop": "Caption",
+  "text": " X ",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "editMinFrame",
+  "cls": "TJvEdit",
+  "path": "FormMain.panelLimitFrames.editMinFrame",
+  "prop": "Hint",
+  "text": "Start frame # (starts at 0!)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "editMaxFrame",
+  "cls": "TJvEdit",
+  "path": "FormMain.panelLimitFrames.editMaxFrame",
+  "prop": "Hint",
+  "text": "End frame #",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "btnLimitApply",
+  "cls": "TButton",
+  "path": "FormMain.panelLimitFrames.btnLimitApply",
+  "prop": "Caption",
+  "text": "Apply",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "btnLimitDisable",
+  "cls": "TButton",
+  "path": "FormMain.panelLimitFrames.btnLimitDisable",
+  "prop": "Caption",
+  "text": "Disable",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "JvSpinEdit1",
+  "cls": "TJvSpinEdit",
+  "path": "FormMain.JvSpinEdit1",
+  "prop": "Hint",
+  "text": "None of your concern...",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "udSharpnessBlur",
+  "cls": "TJvSpinEdit",
+  "path": "FormMain.udSharpnessBlur",
+  "prop": "Hint",
+  "text": "None of your concern...",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Button8",
+  "cls": "TButton",
+  "path": "FormMain.Button8",
+  "prop": "Caption",
+  "text": "Try Qualitys",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "GroupBox7",
+  "cls": "TGroupBox",
+  "path": "FormMain.GroupBox7",
+  "prop": "Caption",
+  "text": "GroupBox7",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Label10",
+  "cls": "TLabel",
+  "path": "FormMain.GroupBox7.Label10",
+  "prop": "Caption",
+  "text": "Label10",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "checkCompensateSubPixelShift",
+  "cls": "TCheckBox",
+  "path": "FormMain.GroupBox7.checkCompensateSubPixelShift",
+  "prop": "Caption",
+  "text": "CompensatePixelShift (Don't use on Surface!)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Memo3",
+  "cls": "TMemo",
+  "path": "FormMain.Memo3[0]",
+  "prop": "Lines.Strings",
+  "text": "Improve Frame displaying performance (rewrite this probably?)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Memo3",
+  "cls": "TMemo",
+  "path": "FormMain.Memo3[2]",
+  "prop": "Lines.Strings",
+  "text": "Add 2x2,4x4 binning option (I guess to tinyavi.pas.. low-level ",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Memo3",
+  "cls": "TMemo",
+  "path": "FormMain.Memo3[3]",
+  "prop": "Lines.Strings",
+  "text": "option, re-open file ",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Memo3",
+  "cls": "TMemo",
+  "path": "FormMain.Memo3[4]",
+  "prop": "Lines.Strings",
+  "text": "when binning is activated )",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Memo3",
+  "cls": "TMemo",
+  "path": "FormMain.Memo3[6]",
+  "prop": "Lines.Strings",
+  "text": "Add ouput options for best frame, and reference frame next to ",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Memo3",
+  "cls": "TMemo",
+  "path": "FormMain.Memo3[7]",
+  "prop": "Lines.Strings",
+  "text": "the stack!",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Memo3",
+  "cls": "TMemo",
+  "path": "FormMain.Memo3[9]",
+  "prop": "Lines.Strings",
+  "text": "Add installer to the software, or at the very least add some ",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Memo3",
+  "cls": "TMemo",
+  "path": "FormMain.Memo3[10]",
+  "prop": "Lines.Strings",
+  "text": "instructions: UNZIP, ",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Memo3",
+  "cls": "TMemo",
+  "path": "FormMain.Memo3[11]",
+  "prop": "Lines.Strings",
+  "text": "run from which locaiton, etc",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Memo3",
+  "cls": "TMemo",
+  "path": "FormMain.Memo3[13]",
+  "prop": "Lines.Strings",
+  "text": "Make use of alignment anchor more clear(batch processing)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Memo3",
+  "cls": "TMemo",
+  "path": "FormMain.Memo3[15]",
+  "prop": "Lines.Strings",
+  "text": "?Saving best x percent data for archiving?",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Memo3",
+  "cls": "TMemo",
+  "path": "FormMain.Memo3[17]",
+  "prop": "Lines.Strings",
+  "text": "Change drizzle radio to checkbox, and allow multiple stacks be ",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Memo3",
+  "cls": "TMemo",
+  "path": "FormMain.Memo3[18]",
+  "prop": "Lines.Strings",
+  "text": "made in one go",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Memo3",
+  "cls": "TMemo",
+  "path": "FormMain.Memo3[20]",
+  "prop": "Lines.Strings",
+  "text": "Allow to save both single stack as well as double stack ",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Memo3",
+  "cls": "TMemo",
+  "path": "FormMain.Memo3[21]",
+  "prop": "Lines.Strings",
+  "text": "reference ",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Memo3",
+  "cls": "TMemo",
+  "path": "FormMain.Memo3[23]",
+  "prop": "Lines.Strings",
+  "text": "After analysis, set percentage to stack automatically based on ",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Memo3",
+  "cls": "TMemo",
+  "path": "FormMain.Memo3[24]",
+  "prop": "Lines.Strings",
+  "text": "crossing point>",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Memo3",
+  "cls": "TMemo",
+  "path": "FormMain.Memo3[26]",
+  "prop": "Lines.Strings",
+  "text": "Try to make high and low in quality graph more robust.",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Memo3",
+  "cls": "TMemo",
+  "path": "FormMain.Memo3[28]",
+  "prop": "Lines.Strings",
+  "text": "Add otpion to remove FFMPEG resulting file after processing..?",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Memo3",
+  "cls": "TMemo",
+  "path": "FormMain.Memo3[30]",
+  "prop": "Lines.Strings",
+  "text": "Ah - just so I don't forget to ask:  would you also consider ",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Memo3",
+  "cls": "TMemo",
+  "path": "FormMain.Memo3[31]",
+  "prop": "Lines.Strings",
+  "text": "allowing the Expand ",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Memo3",
+  "cls": "TMemo",
+  "path": "FormMain.Memo3[32]",
+  "prop": "Lines.Strings",
+  "text": "function to modify the times shown in the file ",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Memo3",
+  "cls": "TMemo",
+  "path": "FormMain.Memo3[33]",
+  "prop": "Lines.Strings",
+  "text": "names to use the time of each segment?  Right now the Expand ",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Memo3",
+  "cls": "TMemo",
+  "path": "FormMain.Memo3[34]",
+  "prop": "Lines.Strings",
+  "text": "function produces ten ",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Memo3",
+  "cls": "TMemo",
+  "path": "FormMain.Memo3[35]",
+  "prop": "Lines.Strings",
+  "text": "images, but they all use the time/filename ",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Memo3",
+  "cls": "TMemo",
+  "path": "FormMain.Memo3[36]",
+  "prop": "Lines.Strings",
+  "text": "created by Firecapture when the video was taken.  (I think ",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Memo3",
+  "cls": "TMemo",
+  "path": "FormMain.Memo3[37]",
+  "prop": "Lines.Strings",
+  "text": "Firecapture names the ",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Memo3",
+  "cls": "TMemo",
+  "path": "FormMain.Memo3[38]",
+  "prop": "Lines.Strings",
+  "text": "file using the time of the midpoint of capture.) ",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Memo3",
+  "cls": "TMemo",
+  "path": "FormMain.Memo3[39]",
+  "prop": "Lines.Strings",
+  "text": " Since WinJupos needs to know the actual time for each image, I ",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Memo3",
+  "cls": "TMemo",
+  "path": "FormMain.Memo3[40]",
+  "prop": "Lines.Strings",
+  "text": "need to manually ",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Memo3",
+  "cls": "TMemo",
+  "path": "FormMain.Memo3[41]",
+  "prop": "Lines.Strings",
+  "text": "modify the time for every image in WJ, which ",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Memo3",
+  "cls": "TMemo",
+  "path": "FormMain.Memo3[42]",
+  "prop": "Lines.Strings",
+  "text": "gets very tedious with 50 or 100 images per night.  If instead ",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Memo3",
+  "cls": "TMemo",
+  "path": "FormMain.Memo3[43]",
+  "prop": "Lines.Strings",
+  "text": "the Expand function ",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Memo3",
+  "cls": "TMemo",
+  "path": "FormMain.Memo3[44]",
+  "prop": "Lines.Strings",
+  "text": "could increment the time for the images, a 30 ",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Memo3",
+  "cls": "TMemo",
+  "path": "FormMain.Memo3[45]",
+  "prop": "Lines.Strings",
+  "text": "minute video with a midpoint capture time of, say, 0530_0 would ",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Memo3",
+  "cls": "TMemo",
+  "path": "FormMain.Memo3[46]",
+  "prop": "Lines.Strings",
+  "text": "result in ten ",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Memo3",
+  "cls": "TMemo",
+  "path": "FormMain.Memo3[47]",
+  "prop": "Lines.Strings",
+  "text": "images with file names with times of 0516_5, 0519_5 ",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Memo3",
+  "cls": "TMemo",
+  "path": "FormMain.Memo3[51]",
+  "prop": "Lines.Strings",
+  "text": "improve autoomatic placement of APs (based on contrast..)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Memo3",
+  "cls": "TMemo",
+  "path": "FormMain.Memo3[54]",
+  "prop": "Lines.Strings",
+  "text": "Add option to randomize AP placement as well a bit!",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Memo3",
+  "cls": "TMemo",
+  "path": "FormMain.Memo3[56]",
+  "prop": "Lines.Strings",
+  "text": "Allow option to Limit Memory usage to say half of your ",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Memo3",
+  "cls": "TMemo",
+  "path": "FormMain.Memo3[57]",
+  "prop": "Lines.Strings",
+  "text": "available memory?",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Button1",
+  "cls": "TButton",
+  "path": "FormMain.Button1",
+  "prop": "Caption",
+  "text": "Get AP1 coordinates",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Button3",
+  "cls": "TButton",
+  "path": "FormMain.Button3",
+  "prop": "Caption",
+  "text": "Quality",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Button5",
+  "cls": "TButton",
+  "path": "FormMain.Button5",
+  "prop": "Caption",
+  "text": "Extract ISS",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "btnBrowse",
+  "cls": "TButton",
+  "path": "FormMain.btnBrowse",
+  "prop": "Caption",
+  "text": "1) Open",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "File1",
+  "cls": "TMenuItem",
+  "path": "FormMain.MainMenu.File1",
+  "prop": "Caption",
+  "text": "File",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "OpenDataBrowser1",
+  "cls": "TMenuItem",
+  "path": "FormMain.MainMenu.File1.OpenDataBrowser1",
+  "prop": "Caption",
+  "text": "Open Data Browser",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Open1",
+  "cls": "TMenuItem",
+  "path": "FormMain.MainMenu.File1.Open1",
+  "prop": "Caption",
+  "text": "Open AVI/SER",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "OpenImages1",
+  "cls": "TMenuItem",
+  "path": "FormMain.MainMenu.File1.OpenImages1",
+  "prop": "Caption",
+  "text": "Open Images",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Close1",
+  "cls": "TMenuItem",
+  "path": "FormMain.MainMenu.File1.Close1",
+  "prop": "Caption",
+  "text": "Close",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "SaveAsF121",
+  "cls": "TMenuItem",
+  "path": "FormMain.MainMenu.File1.SaveAsF121",
+  "prop": "Caption",
+  "text": "Save Stack As",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Sendstackto1",
+  "cls": "TMenuItem",
+  "path": "FormMain.MainMenu.File1.Sendstackto1",
+  "prop": "Caption",
+  "text": "Send Stack To .. ",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "OpenFileLocationF101",
+  "cls": "TMenuItem",
+  "path": "FormMain.MainMenu.File1.OpenFileLocationF101",
+  "prop": "Caption",
+  "text": "Show Output Directory",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "LoadSession1",
+  "cls": "TMenuItem",
+  "path": "FormMain.MainMenu.File1.LoadSession1",
+  "prop": "Caption",
+  "text": "Load Session",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "SaveSession1",
+  "cls": "TMenuItem",
+  "path": "FormMain.MainMenu.File1.SaveSession1",
+  "prop": "Caption",
+  "text": "Save Session",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Exit1",
+  "cls": "TMenuItem",
+  "path": "FormMain.MainMenu.File1.Exit1",
+  "prop": "Caption",
+  "text": "Exit",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "menuMemoryUsage",
+  "cls": "TMenuItem",
+  "path": "FormMain.MainMenu.menuMemoryUsage",
+  "prop": "Caption",
+  "text": "Memory Usage",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "menuBufferingOff",
+  "cls": "TMenuItem",
+  "path": "FormMain.MainMenu.menuMemoryUsage.menuBufferingOff",
+  "prop": "Caption",
+  "text": "No Buffering",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "menuBufferingDynamic",
+  "cls": "TMenuItem",
+  "path": "FormMain.MainMenu.menuMemoryUsage.menuBufferingDynamic",
+  "prop": "Caption",
+  "text": "Adaptive Buffering",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "menuBufferingDynamic",
+  "cls": "TMenuItem",
+  "path": "FormMain.MainMenu.menuMemoryUsage.menuBufferingDynamic",
+  "prop": "Hint",
+  "text": "Switch buffer off when low on memory!",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "menuColor",
+  "cls": "TMenuItem",
+  "path": "FormMain.MainMenu.menuColor",
+  "prop": "Caption",
+  "text": "Colour",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "menuAutoColor",
+  "cls": "TMenuItem",
+  "path": "FormMain.MainMenu.menuColor.menuAutoColor",
+  "prop": "Caption",
+  "text": "Auto Detect",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "menuGrayscale",
+  "cls": "TMenuItem",
+  "path": "FormMain.MainMenu.menuColor.menuGrayscale",
+  "prop": "Caption",
+  "text": "Grayscale",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "menuRGB",
+  "cls": "TMenuItem",
+  "path": "FormMain.MainMenu.menuColor.menuRGB",
+  "prop": "Caption",
+  "text": "RGB",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "menuBayerRGGB",
+  "cls": "TMenuItem",
+  "path": "FormMain.MainMenu.menuColor.menuBayerRGGB",
+  "prop": "Caption",
+  "text": "Force bayer RGGB",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "menuBayerGRBG",
+  "cls": "TMenuItem",
+  "path": "FormMain.MainMenu.menuColor.menuBayerGRBG",
+  "prop": "Caption",
+  "text": "Force bayer GRBG",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "menuBayerGBRG",
+  "cls": "TMenuItem",
+  "path": "FormMain.MainMenu.menuColor.menuBayerGBRG",
+  "prop": "Caption",
+  "text": "Force bayer GBRG",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "menuBayerBGGR",
+  "cls": "TMenuItem",
+  "path": "FormMain.MainMenu.menuColor.menuBayerBGGR",
+  "prop": "Caption",
+  "text": "Force bayer BGGR",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Advanced1",
+  "cls": "TMenuItem",
+  "path": "FormMain.MainMenu.Advanced1",
+  "prop": "Caption",
+  "text": "Advanced",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "menuDontStoreSettings",
+  "cls": "TMenuItem",
+  "path": "FormMain.MainMenu.Advanced1.menuDontStoreSettings",
+  "prop": "Caption",
+  "text": "Don't store Sessions automatically",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "menuStoreSettingAS3",
+  "cls": "TMenuItem",
+  "path": "FormMain.MainMenu.Advanced1.menuStoreSettingAS3",
+  "prop": "Caption",
+  "text": "Save session next to each Stack (.as3 file)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "menuVTR",
+  "cls": "TMenuItem",
+  "path": "FormMain.MainMenu.Advanced1.menuVTR",
+  "prop": "Caption",
+  "text": "Variable Transparency Recovery",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "menuVTR",
+  "cls": "TMenuItem",
+  "path": "FormMain.MainMenu.Advanced1.menuVTR",
+  "prop": "Hint",
+  "text": "ONLY use under variable transparancy conditions",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "menuNB",
+  "cls": "TMenuItem",
+  "path": "FormMain.MainMenu.Advanced1.menuNB",
+  "prop": "Caption",
+  "text": "Normalize Brightness Per Frame",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "N1binnedpixel1",
+  "cls": "TMenuItem",
+  "path": "FormMain.MainMenu.Advanced1.menuNB.N1binnedpixel1",
+  "prop": "Caption",
+  "text": "small scale",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "basedon101",
+  "cls": "TMenuItem",
+  "path": "FormMain.MainMenu.Advanced1.menuNB.basedon101",
+  "prop": "Caption",
+  "text": "medium scale",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "basedon1001",
+  "cls": "TMenuItem",
+  "path": "FormMain.MainMenu.Advanced1.menuNB.basedon1001",
+  "prop": "Caption",
+  "text": "large scale",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Off1",
+  "cls": "TMenuItem",
+  "path": "FormMain.MainMenu.Advanced1.menuNB.Off1",
+  "prop": "Caption",
+  "text": "Off",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "turnOffMisformedFrames1",
+  "cls": "TMenuItem",
+  "path": "FormMain.MainMenu.Advanced1.turnOffMisformedFrames1",
+  "prop": "Caption",
+  "text": "Detect Abrupt Horizontal or Vertical Artifacts (e.g. planet on edge of FOV)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "turnOffMisformedFrames1",
+  "cls": "TMenuItem",
+  "path": "FormMain.MainMenu.Advanced1.turnOffMisformedFrames1",
+  "prop": "Hint",
+  "text": "Locate frames with horizontal or vertical artefacts, and set their quality to 0",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "menuExhaustiveAlignment",
+  "cls": "TMenuItem",
+  "path": "FormMain.MainMenu.Advanced1.menuExhaustiveAlignment",
+  "prop": "Caption",
+  "text": "Brute Force Alignment (Slow - Recommended for Deepsky)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "UseNearestinsteadofSharpestAPRecombination1",
+  "cls": "TMenuItem",
+  "path": "FormMain.MainMenu.Advanced1.UseNearestinsteadofSharpestAPRecombination1",
+  "prop": "Caption",
+  "text": "Use Nearest instead of Sharpest MAP Recombination",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "UseNearestinsteadofSharpestAPRecombination1",
+  "cls": "TMenuItem",
+  "path": "FormMain.MainMenu.Advanced1.UseNearestinsteadofSharpestAPRecombination1",
+  "prop": "Hint",
+  "text": "Use Nearest instead of Sharpest MAP Recombination",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "UltrasmoothMAPRecombinationmightblurdetails1",
+  "cls": "TMenuItem",
+  "path": "FormMain.MainMenu.Advanced1.UltrasmoothMAPRecombinationmightblurdetails1",
+  "prop": "Caption",
+  "text": "Ultra-smooth MAP Recombination (might blur details!)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "UltrasmoothMAPRecombinationmightblurdetails1",
+  "cls": "TMenuItem",
+  "path": "FormMain.MainMenu.Advanced1.UltrasmoothMAPRecombinationmightblurdetails1",
+  "prop": "Hint",
+  "text": "Ultra-smooth MAP Recombination (might blur details!)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Export1",
+  "cls": "TMenuItem",
+  "path": "FormMain.MainMenu.Advanced1.Export1",
+  "prop": "Caption",
+  "text": "Export",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "AltAzDerotation1",
+  "cls": "TMenuItem",
+  "path": "FormMain.MainMenu.Advanced1.AltAzDerotation1",
+  "prop": "Caption",
+  "text": "Experimental Features && Parameter Tuning",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Discard2XGlobalQuality1",
+  "cls": "TMenuItem",
+  "path": "FormMain.MainMenu.Advanced1.Discard2XGlobalQuality1",
+  "prop": "Caption",
+  "text": "Discard worst Global Frames (alt+click in quality graph to set threshold)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Discard2XGlobalQuality1",
+  "cls": "TMenuItem",
+  "path": "FormMain.MainMenu.Advanced1.Discard2XGlobalQuality1",
+  "prop": "Hint",
+  "text": "alt + LMB click in quality graph to set threshold",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "ImageCalibration1",
+  "cls": "TMenuItem",
+  "path": "FormMain.MainMenu.ImageCalibration1",
+  "prop": "Caption",
+  "text": "Image Calibration",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Disable1",
+  "cls": "TMenuItem",
+  "path": "FormMain.MainMenu.ImageCalibration1.Disable1",
+  "prop": "Caption",
+  "text": "Clear loaded dark, flat && dead",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "AutomaticColumnNoiseCorrectionverticallines1",
+  "cls": "TMenuItem",
+  "path": "FormMain.MainMenu.ImageCalibration1.AutomaticColumnNoiseCorrectionverticallines1",
+  "prop": "Caption",
+  "text": "Column Noise Correction (vertical lines)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "RowNoiseCorrection1",
+  "cls": "TMenuItem",
+  "path": "FormMain.MainMenu.ImageCalibration1.RowNoiseCorrection1",
+  "prop": "Caption",
+  "text": "Row Noise Correction (horizontal lines, e.g. IMX174 sensors)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "FFixedoffset1",
+  "cls": "TMenuItem",
+  "path": "FormMain.MainMenu.ImageCalibration1.FFixedoffset1",
+  "prop": "Caption",
+  "text": "Apply New Background Value",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Dark1",
+  "cls": "TMenuItem",
+  "path": "FormMain.MainMenu.ImageCalibration1.Dark1",
+  "prop": "Caption",
+  "text": "Load Master Dark",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Flat1",
+  "cls": "TMenuItem",
+  "path": "FormMain.MainMenu.ImageCalibration1.Flat1",
+  "prop": "Caption",
+  "text": "Load Master Flat",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Dead1",
+  "cls": "TMenuItem",
+  "path": "FormMain.MainMenu.ImageCalibration1.Dead1",
+  "prop": "Caption",
+  "text": "Load Dead Pixel Map",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "CreateMasterFrameDark",
+  "cls": "TMenuItem",
+  "path": "FormMain.MainMenu.ImageCalibration1.CreateMasterFrameDark",
+  "prop": "Caption",
+  "text": "Create Master Frame (uses master dark if loaded)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "menuHelp",
+  "cls": "TMenuItem",
+  "path": "FormMain.MainMenu.menuHelp",
+  "prop": "Caption",
+  "text": "Help",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Checkfornewversion1",
+  "cls": "TMenuItem",
+  "path": "FormMain.MainMenu.menuHelp.Checkfornewversion1",
+  "prop": "Caption",
+  "text": "Visit AutoStakkert! website",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "SaveFormBitmapToBMPFile1",
+  "cls": "TMenuItem",
+  "path": "FormMain.MainMenu.menuHelp.SaveFormBitmapToBMPFile1",
+  "prop": "Caption",
+  "text": "Save Debugging Screenshots",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "SaveFormBitmapToBMPFile1",
+  "cls": "TMenuItem",
+  "path": "FormMain.MainMenu.menuHelp.SaveFormBitmapToBMPFile1",
+  "prop": "Hint",
+  "text": "Saves screenshots in debug_data folder",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "ShowAutoStakkert3SettingsDirectory1",
+  "cls": "TMenuItem",
+  "path": "FormMain.MainMenu.menuHelp.ShowAutoStakkert3SettingsDirectory1",
+  "prop": "Caption",
+  "text": "Show AutoStakkert!4 Settings Directory",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "openDark",
+  "cls": "TOpenDialog",
+  "path": "FormMain.openDark",
+  "prop": "Filter",
+  "text": "Supported Image Files|*.bmp; *.png;*.tif;*.tiff;*.jpg;*.jpeg; *.psd; *.fit; *.fits; *.fts",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "openDark",
+  "cls": "TOpenDialog",
+  "path": "FormMain.openDark",
+  "prop": "Title",
+  "text": "Open Dark",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "dlgSaveMaster",
+  "cls": "TSaveDialog",
+  "path": "FormMain.dlgSaveMaster",
+  "prop": "DefaultExt",
+  "text": ".tif",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "dlgSaveMaster",
+  "cls": "TSaveDialog",
+  "path": "FormMain.dlgSaveMaster",
+  "prop": "Filter",
+  "text": "TIF|*.tif",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "dlgSaveStack",
+  "cls": "TSaveDialog",
+  "path": "FormMain.dlgSaveStack",
+  "prop": "DefaultExt",
+  "text": ".tif",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "dlgSaveStack",
+  "cls": "TSaveDialog",
+  "path": "FormMain.dlgSaveStack",
+  "prop": "Filter",
+  "text": "PNG (16-bit, lossless)|*.png|TIF (16-bit, lossless)|*.tif|FIT|*.fit",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "dlgSaveStack",
+  "cls": "TSaveDialog",
+  "path": "FormMain.dlgSaveStack",
+  "prop": "Title",
+  "text": "Save Stack",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "ForceRGBoutput1",
+  "cls": "TMenuItem",
+  "path": "FormMain.popupOutputColor.ForceRGBoutput1",
+  "prop": "Caption",
+  "text": "Force RGB output",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "AutomaticgrayscaleorRGB1",
+  "cls": "TMenuItem",
+  "path": "FormMain.popupOutputColor.AutomaticgrayscaleorRGB1",
+  "prop": "Caption",
+  "text": "Automatic (grayscale or RGB)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Uncompressed1",
+  "cls": "TMenuItem",
+  "path": "FormMain.popupMenuTIF.Uncompressed1",
+  "prop": "Caption",
+  "text": "16-bit uncompressed",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "LZWCompressed1",
+  "cls": "TMenuItem",
+  "path": "FormMain.popupMenuTIF.LZWCompressed1",
+  "prop": "Caption",
+  "text": "16-bit Lossless",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "N32bitchannelFloatscaled01uncompressed1",
+  "cls": "TMenuItem",
+  "path": "FormMain.popupMenuTIF.N32bitchannelFloatscaled01uncompressed1",
+  "prop": "Caption",
+  "text": "32 bit/channel Float (scaled 0 - 1) uncompressed",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "Disableblacklevelcorrection1",
+  "cls": "TMenuItem",
+  "path": "FormMain.popupMenuNormalize.Disableblacklevelcorrection1",
+  "prop": "Caption",
+  "text": "Disable black level correction",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "IndependantRGBchannel1",
+  "cls": "TMenuItem",
+  "path": "FormMain.popupMenuNormalize.IndependantRGBchannel1",
+  "prop": "Caption",
+  "text": "Independant RGB-channel",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "dlgSaveSession",
+  "cls": "TSaveDialog",
+  "path": "FormMain.dlgSaveSession",
+  "prop": "DefaultExt",
+  "text": ".as3",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "dlgSaveSession",
+  "cls": "TSaveDialog",
+  "path": "FormMain.dlgSaveSession",
+  "prop": "Filter",
+  "text": "AS!3 Session|*.as3",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "dlgSaveSession",
+  "cls": "TSaveDialog",
+  "path": "FormMain.dlgSaveSession",
+  "prop": "Title",
+  "text": "Save Stack",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "dlgLoadSession",
+  "cls": "TOpenDialog",
+  "path": "FormMain.dlgLoadSession",
+  "prop": "DefaultExt",
+  "text": "*.as3",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "dlgLoadSession",
+  "cls": "TOpenDialog",
+  "path": "FormMain.dlgLoadSession",
+  "prop": "Filter",
+  "text": "AS!3 Session|*.as3",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "dlgLoadSession",
+  "cls": "TOpenDialog",
+  "path": "FormMain.dlgLoadSession",
+  "prop": "Title",
+  "text": "Open AutoStakkert!3 Session",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "menuSurfaceOneThread",
+  "cls": "TMenuItem",
+  "path": "FormMain.popupImprovedMenu.menuSurfaceOneThread",
+  "prop": "Caption",
+  "text": "Use previous frame offset as base searching point (slow, uses just one thread)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "menuSurfaceVeryLargeSearch",
+  "cls": "TMenuItem",
+  "path": "FormMain.popupImprovedMenu.menuSurfaceVeryLargeSearch",
+  "prop": "Caption",
+  "text": "Use a very large search area",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "openDialogContainers",
+  "cls": "TOpenDialog",
+  "path": "FormMain.openDialogContainers",
+  "prop": "Filter",
+  "text": "All Supported Video Formats|*.avi; *.ser|Image Files|*.fit; *.fits; *.fts; *.tif; *.tiff; *.bmp; *.jpg; *.jpeg; *.png|AVI Video|*.avi|SER|*.ser|Others (requires FFmpeg)",
+  "vtype": 6
+ },
+ {
+  "form": "dfm\\TFORMMAIN",
+  "obj": "openDialogContainers",
+  "cls": "TOpenDialog",
+  "path": "FormMain.openDialogContainers",
+  "prop": "Title",
+  "text": "Open your file(s)  -  (Images and folders can also be dragged and dropped onto main forms!)",
+  "vtype": 6
+ }
+]
